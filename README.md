@@ -165,18 +165,6 @@ reportlab
 
 ---
 
-## 📸 Screenshots
-
-Add screenshots of:
-
-* Dashboard
-* Predictive Maintenance
-* Energy Analytics
-* Machine Health Score
-* Real-Time Alerts
-* PDF Report Generator
-
----
 
 ## 🔮 Future Enhancements
 
@@ -188,5 +176,23 @@ Add screenshots of:
 * Mobile Dashboard
 * AI-Based Root Cause Analysis
 
+---
+
+## 📸 Screenshots
+
+ <p align="center">
+  <img src="screenshots/dashboard.png" width="45%">
+  <img src="screenshots/predictive_maintaince.png" width="45%">
+</p>
+
+<p align="center">
+  <img src="screenshots/energy_consumption.png" width="45%">
+  <img src="screenshots/machine_health.png" width="45%">
+</p>
+
+<p align="center">
+  <img src="screenshots/real_time.png" width="45%">
+  <img src="screenshots/pdf_report.png" width="45%">
+</p>
 ---
 
