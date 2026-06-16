@@ -1,0 +1,801 @@
+MachineID,ProductionDate,Shift,Temperature,Pressure,MachineSpeed,Humidity,Vibration,PowerConsumption,ToolWear,OperatorID,OperatorExperience,ProductionTime,MaterialQuality,ProductionQuantity,DowntimeMinutes,MaintenanceHistory,MaintenanceCost,QualityScore,FailureStatus,FeedbackText
+MCH-007,08-08-2025,Night,50,27,2705,82,6.9,222.45,100,OP-026,3,8,Medium,986,80,Recent,2329.58,64,0,Production quality is good
+MCH-020,16-03-2025,Evening,51,38,2722,52,1.09,147.35,6,OP-029,5,4,Low,150,13,Recent,3859.12,70,0,Minor vibration noticed
+MCH-015,04-01-2025,Evening,97,79,3222,76,2.5,249.16,25,OP-049,7,12,High,180,70,Recent,3333.03,78,0,Unexpected downtime occurred
+MCH-011,01-12-2025,Night,78,61,4805,61,8.19,71.76,89,OP-043,14,8,Low,135,85,Overdue,2285.14,67,1,System running smoothly
+MCH-008,14-05-2025,Night,82,20,3792,81,1.9,419.22,87,OP-028,8,8,Medium,166,50,Scheduled,1200.84,71,0,Efficient production process
+MCH-007,28-04-2025,Morning,59,76,2697,76,3.76,421.85,75,OP-028,12,3,Low,740,64,Scheduled,3661.63,74,0,Quality issues observed
+MCH-019,04-04-2025,Morning,99,48,2444,62,8.71,314.6,15,OP-008,11,9,High,981,92,Recent,3568.52,88,1,Machine requires maintenance
+MCH-011,03-03-2025,Evening,89,64,4205,86,1.97,208.9,22,OP-023,7,3,High,766,51,Recent,851.15,81,0,Quality issues observed
+MCH-011,13-07-2025,Night,70,68,4462,75,1.29,409.9,39,OP-029,9,1,Medium,856,94,Recent,4582.28,91,0,System running smoothly
+MCH-004,01-12-2025,Evening,77,54,2759,34,5.1,299.61,59,OP-005,5,2,Medium,722,29,Scheduled,415.59,76,0,Minor vibration noticed
+MCH-008,22-07-2025,Night,60,59,2524,72,3.37,421.67,72,OP-042,10,6,High,779,56,Scheduled,369.68,82,0,Quality issues observed
+MCH-003,26-01-2025,Morning,83,33,1664,77,5.85,334.16,31,OP-007,11,12,Low,580,78,Recent,1018.02,84,0,Machine requires maintenance
+MCH-002,22-06-2025,Evening,57,54,1032,63,8.14,402.98,14,OP-042,15,10,High,567,81,Scheduled,4556.36,97,0,Operator performed well
+MCH-012,27-10-2025,Evening,71,67,3102,69,1.8,319.35,100,OP-036,3,2,Low,241,98,Scheduled,2647.99,65,0,Tool wear increasing
+MCH-006,13-05-2025,Night,57,64,3566,40,6.02,236.36,12,OP-041,6,6,High,455,113,Recent,3960.91,88,0,Quality issues observed
+MCH-002,22-11-2025,Morning,98,39,3803,90,5.3,481.08,4,OP-027,5,1,High,808,29,Recent,1216.43,94,0,Operator performed well
+MCH-001,28-04-2025,Evening,64,75,4896,79,1.87,293.5,74,OP-046,12,11,High,570,97,Scheduled,2502.09,86,0,Operator performed well
+MCH-012,20-11-2025,Morning,66,68,4709,32,6.43,322.29,73,OP-002,4,1,Medium,720,41,Scheduled,1855.62,78,0,Production quality is good
+MCH-012,02-10-2025,Evening,72,32,3059,87,3.1,149.22,51,OP-025,12,5,Medium,987,10,Recent,4156.36,88,0,Tool wear increasing
+MCH-017,31-07-2025,Morning,73,80,2551,62,5.13,331.54,76,OP-009,2,10,Medium,690,26,Recent,210.76,66,0,Efficient production process
+MCH-010,13-08-2025,Night,94,57,1719,40,1.28,307.22,40,OP-027,7,11,Low,772,23,Scheduled,1294.83,62,0,Machine requires maintenance
+MCH-016,20-01-2025,Evening,68,68,3602,45,4.87,133.18,52,OP-001,13,9,Medium,538,98,Recent,847.61,89,0,Unexpected downtime occurred
+MCH-015,23-04-2025,Evening,54,65,3420,47,3.41,76.81,49,OP-023,5,8,Medium,630,38,Scheduled,4310.03,76,0,System running smoothly
+MCH-015,20-05-2025,Morning,81,68,1483,59,8.31,321.96,14,OP-010,4,3,High,226,71,Scheduled,2390.96,82,0,Unexpected downtime occurred
+MCH-019,16-02-2025,Morning,93,27,1972,77,1.04,393.66,6,OP-042,12,3,Medium,304,114,Recent,2080.68,76,0,Quality issues observed
+MCH-012,01-01-2025,Evening,50,62,4718,84,4.48,285.53,39,OP-025,14,1,Low,128,17,Recent,2302.47,80,0,Tool wear increasing
+MCH-020,31-03-2025,Night,72,39,4299,39,4.86,152.05,27,OP-003,8,3,Medium,544,76,Scheduled,4862.43,96,0,Quality issues observed
+MCH-003,22-05-2025,Morning,86,79,3670,47,7.39,349.93,31,OP-006,9,12,Medium,818,44,Recent,4266.31,77,0,Tool wear increasing
+MCH-005,16-11-2025,Morning,57,52,1306,67,5.96,86.05,98,OP-006,9,12,Medium,563,87,Recent,3561.21,72,0,Machine requires maintenance
+MCH-019,07-02-2025,Morning,62,45,1456,48,6.84,248.83,14,OP-002,3,12,Medium,379,114,Scheduled,1523.35,79,0,System running smoothly
+MCH-007,20-10-2025,Evening,57,58,3207,65,7.88,123.52,99,OP-018,3,11,High,250,86,Recent,909.35,78,0,System running smoothly
+MCH-009,19-05-2025,Evening,72,40,1330,88,8.69,133.01,84,OP-023,5,1,Medium,339,11,Scheduled,4615.02,77,1,Machine requires maintenance
+MCH-007,22-12-2025,Evening,92,72,3823,42,3.48,141.03,69,OP-002,5,8,Medium,365,48,Recent,2173.07,65,0,Efficient production process
+MCH-018,29-11-2025,Evening,50,68,1224,85,5.61,224.02,64,OP-012,10,1,Medium,793,93,Scheduled,1465.9,77,0,Operator performed well
+MCH-004,16-09-2025,Night,94,61,4030,75,8.48,73.02,3,OP-022,2,5,High,204,30,Recent,2407.51,87,1,Tool wear increasing
+MCH-014,10-06-2025,Night,100,62,3776,32,9.9,229.01,10,OP-037,1,9,Medium,532,91,Overdue,4597.45,67,1,Excellent machine performance
+MCH-018,27-06-2025,Evening,73,73,4575,39,8.95,280.27,25,OP-020,8,7,High,596,21,Scheduled,1996.63,90,0,Excellent machine performance
+MCH-009,10-01-2025,Night,84,60,2479,67,4.03,267.48,60,OP-039,3,4,Low,539,43,Recent,2856.94,70,0,Operator performed well
+MCH-002,18-09-2025,Morning,73,28,4116,30,2.35,222.25,36,OP-024,1,11,High,847,91,Scheduled,4034.53,78,0,Quality issues observed
+MCH-020,18-05-2025,Morning,66,43,4285,84,5.15,427.62,22,OP-048,1,9,Medium,784,63,Recent,2192.95,82,0,Tool wear increasing
+MCH-015,21-06-2025,Morning,54,56,2082,85,7.55,115.4,92,OP-020,11,9,Medium,257,76,Scheduled,1244.35,70,0,Minor vibration noticed
+MCH-007,13-01-2025,Evening,69,68,1643,56,5.18,277.56,84,OP-001,15,2,Medium,271,24,Overdue,4973.18,92,1,System running smoothly
+MCH-012,17-06-2025,Morning,70,60,1615,75,5.09,77.92,90,OP-001,2,10,Medium,593,107,Scheduled,4787.2,67,0,Unexpected downtime occurred
+MCH-008,10-05-2025,Night,89,36,1194,37,8.46,82.02,39,OP-017,6,10,Low,410,50,Recent,4233.05,68,0,Minor vibration noticed
+MCH-015,25-03-2025,Evening,80,43,4996,80,3.93,308.24,76,OP-001,6,11,High,502,109,Scheduled,3473.03,86,0,Unexpected downtime occurred
+MCH-003,17-11-2025,Night,95,40,1488,75,8.67,304.71,22,OP-045,14,12,Medium,768,6,Recent,1544.84,86,1,System running smoothly
+MCH-014,15-11-2025,Morning,85,70,3204,71,4.36,445.12,15,OP-030,3,6,High,869,108,Scheduled,4575.72,83,0,Excellent machine performance
+MCH-017,11-04-2025,Morning,60,78,3657,46,3.62,301.04,93,OP-041,12,4,High,775,5,Scheduled,1450.23,83,0,Machine requires maintenance
+MCH-004,25-11-2025,Morning,64,58,2249,38,4.81,481.91,60,OP-047,4,8,Medium,758,23,Recent,4023.97,74,0,Efficient production process
+MCH-018,30-09-2025,Evening,68,74,3459,90,7.74,71.91,67,OP-003,12,12,High,765,18,Recent,4599.47,88,0,Production quality is good
+MCH-008,22-09-2025,Night,56,60,4276,35,1.7,94.1,79,OP-046,13,11,Medium,562,82,Scheduled,3054.72,77,0,Quality issues observed
+MCH-004,07-02-2025,Evening,100,58,2102,72,2.37,69.83,30,OP-011,2,7,Low,466,99,Scheduled,4034.98,57,0,Operator performed well
+MCH-002,04-04-2025,Evening,77,32,2147,54,9.54,133.37,52,OP-024,2,7,High,649,114,Recent,3979.31,75,0,Excellent machine performance
+MCH-006,05-04-2025,Morning,100,30,3518,68,2.17,293.57,24,OP-022,15,11,Medium,742,8,Recent,1046.47,89,0,Machine requires maintenance
+MCH-010,01-11-2025,Evening,92,65,2241,78,5.89,340.51,43,OP-044,7,10,Medium,969,111,Scheduled,3372.83,67,0,Machine requires maintenance
+MCH-004,10-03-2025,Evening,54,38,1515,89,6,70.51,11,OP-045,13,9,Medium,354,35,Recent,557.99,84,0,Unexpected downtime occurred
+MCH-018,14-11-2025,Morning,54,30,2625,57,5.15,475.69,89,OP-026,1,5,Medium,307,101,Recent,2588.47,70,0,Machine requires maintenance
+MCH-012,24-08-2025,Evening,79,32,2127,62,6.63,428.97,100,OP-013,7,6,High,549,39,Recent,894.95,83,0,Tool wear increasing
+MCH-002,30-11-2025,Morning,81,65,1392,83,2.68,183.48,96,OP-001,14,1,Low,194,92,Recent,2140.11,77,0,Quality issues observed
+MCH-010,17-05-2025,Morning,57,64,1630,66,5.75,84.73,91,OP-024,12,6,Medium,959,23,Scheduled,4181.61,75,0,Production quality is good
+MCH-004,17-03-2025,Morning,59,20,4716,38,4.04,126.45,8,OP-010,14,2,Medium,938,47,Overdue,4937.12,93,0,Excellent machine performance
+MCH-014,04-02-2025,Morning,87,59,2847,47,6.79,107.12,11,OP-035,12,6,Medium,577,62,Scheduled,1658,92,0,Tool wear increasing
+MCH-016,01-01-2025,Evening,96,63,3655,85,1.84,105.48,68,OP-024,14,9,Medium,782,68,Recent,2706.58,77,0,Excellent machine performance
+MCH-015,23-10-2025,Morning,81,38,1979,88,5.92,283.35,53,OP-028,1,8,Low,861,52,Scheduled,2605.36,60,0,Efficient production process
+MCH-008,16-11-2025,Morning,97,31,1433,50,2.26,160.63,53,OP-036,14,9,Low,289,53,Scheduled,4776.57,72,0,Production quality is good
+MCH-014,01-03-2025,Evening,77,27,4402,31,3.15,211.16,27,OP-016,6,10,Medium,810,41,Recent,2445.06,85,0,Machine requires maintenance
+MCH-008,16-11-2025,Evening,66,27,4214,90,2.58,495.28,55,OP-040,3,8,High,583,118,Overdue,3525.62,83,0,Efficient production process
+MCH-016,15-12-2025,Night,80,80,4871,87,2.24,357.94,98,OP-016,8,3,Low,832,44,Scheduled,4616.77,60,0,Unexpected downtime occurred
+MCH-013,24-11-2025,Evening,57,72,3587,72,8.34,477.04,68,OP-017,6,8,High,635,89,Overdue,1929.55,81,1,Efficient production process
+MCH-018,24-09-2025,Evening,89,64,1277,88,3.21,114.15,97,OP-015,11,6,High,855,13,Scheduled,4520.4,86,0,Minor vibration noticed
+MCH-015,27-12-2025,Night,74,31,1232,89,9.31,221.96,97,OP-016,2,6,High,522,102,Scheduled,4595.54,73,1,Unexpected downtime occurred
+MCH-013,17-08-2025,Evening,58,80,2552,67,9.71,299.63,76,OP-015,8,6,High,935,28,Recent,4660.25,73,0,Production quality is good
+MCH-009,27-09-2025,Evening,51,67,2594,87,5.93,84.54,57,OP-034,5,3,Medium,739,115,Scheduled,1425.19,68,0,Quality issues observed
+MCH-015,12-11-2025,Evening,64,52,2113,69,1.86,51.88,77,OP-011,8,10,Medium,704,5,Recent,2061.74,80,0,Minor vibration noticed
+MCH-013,13-10-2025,Evening,99,64,4563,65,4.06,351.7,74,OP-001,8,1,Medium,911,6,Overdue,4364.94,71,1,Excellent machine performance
+MCH-001,18-10-2025,Night,52,45,4270,79,8.08,338.82,41,OP-015,6,12,Medium,232,36,Scheduled,1859.89,87,0,Operator performed well
+MCH-007,01-08-2025,Evening,98,58,3409,89,3.99,234.85,37,OP-026,2,4,High,154,52,Overdue,3041.24,79,1,Operator performed well
+MCH-009,14-06-2025,Evening,85,47,4512,72,1.33,270.34,67,OP-004,8,10,Medium,609,17,Scheduled,678.47,87,0,Minor vibration noticed
+MCH-001,05-01-2025,Night,53,77,1025,66,5.79,236.95,52,OP-043,15,12,High,769,86,Overdue,375.75,83,0,Quality issues observed
+MCH-012,05-12-2025,Morning,63,24,4096,44,8.53,60.8,32,OP-005,15,6,Low,640,107,Recent,2118.77,85,0,Tool wear increasing
+MCH-008,19-03-2025,Night,90,27,2417,57,8.06,200.92,70,OP-035,11,11,High,509,37,Scheduled,2936.69,92,0,Operator performed well
+MCH-011,03-03-2025,Morning,90,44,3554,47,2.16,129.69,55,OP-013,6,12,Medium,310,58,Scheduled,2024.23,78,0,Minor vibration noticed
+MCH-019,12-05-2025,Night,74,46,4372,63,6.89,94.29,71,OP-010,6,10,Medium,765,0,Scheduled,2930.91,94,0,Production quality is good
+MCH-017,30-03-2025,Night,99,65,4410,51,2.59,480.52,100,OP-011,8,2,Medium,392,67,Scheduled,2623.91,60,1,System running smoothly
+MCH-008,25-08-2025,Evening,59,42,3314,40,2.57,319.71,50,OP-018,1,7,High,833,114,Recent,3459.97,78,0,Quality issues observed
+MCH-003,11-02-2025,Morning,70,49,1460,87,8.8,377.9,73,OP-034,2,7,Medium,214,43,Recent,3282.71,81,0,Quality issues observed
+MCH-003,30-03-2025,Evening,85,64,4764,86,2.87,191.91,42,OP-039,12,11,High,769,46,Overdue,2178.8,92,0,Tool wear increasing
+MCH-001,23-10-2025,Morning,61,66,3503,42,3,226.92,14,OP-041,12,4,High,358,34,Scheduled,2182.48,96,0,Unexpected downtime occurred
+MCH-005,24-11-2025,Night,76,42,4431,33,0.51,156.62,37,OP-042,9,4,High,862,86,Recent,789.81,98,0,Machine requires maintenance
+MCH-010,22-10-2025,Night,89,68,2091,51,8.77,93.63,14,OP-050,11,1,Low,221,90,Scheduled,2614.87,76,0,Operator performed well
+MCH-007,14-04-2025,Morning,51,66,2006,36,8.03,130.56,4,OP-023,12,2,High,398,59,Overdue,2977.18,93,1,Machine requires maintenance
+MCH-009,14-01-2025,Evening,62,39,3910,90,6.46,408.88,92,OP-007,8,9,High,874,89,Recent,2434.8,85,0,Machine requires maintenance
+MCH-007,15-10-2025,Evening,81,37,4483,72,7.63,354.9,82,OP-039,12,10,Low,480,51,Overdue,1695.97,78,1,Production quality is good
+MCH-009,28-06-2025,Evening,80,37,2994,83,1.94,296.12,53,OP-003,7,8,Low,660,7,Overdue,3636.08,73,0,Excellent machine performance
+MCH-008,05-05-2025,Evening,65,21,1490,53,4.85,263.79,50,OP-012,7,8,Low,988,106,Overdue,465.84,70,0,Machine requires maintenance
+MCH-012,19-12-2025,Night,81,23,4904,33,3.84,465.1,9,OP-007,5,9,Low,940,79,Overdue,4580.76,68,0,Quality issues observed
+MCH-002,23-01-2025,Night,81,49,2072,57,1.39,82.73,11,OP-049,2,7,Medium,600,40,Scheduled,201.15,80,0,Tool wear increasing
+MCH-001,04-03-2025,Night,83,52,4758,44,5.12,176.27,3,OP-026,11,9,High,396,2,Recent,4815.52,100,0,Tool wear increasing
+MCH-016,23-05-2025,Night,60,55,3611,30,9.25,207.47,94,OP-033,6,10,Medium,461,95,Recent,2365.54,74,1,System running smoothly
+MCH-005,02-06-2025,Night,59,37,4173,84,0.88,402.09,17,OP-037,10,12,Medium,688,68,Recent,2122.08,82,0,Excellent machine performance
+MCH-003,25-05-2025,Evening,64,56,1215,32,3.27,496.63,79,OP-048,3,2,High,562,83,Scheduled,1356.58,78,0,Unexpected downtime occurred
+MCH-012,13-08-2025,Evening,66,38,4509,43,2.47,158.3,35,OP-015,4,6,Medium,537,13,Recent,149.35,87,0,Quality issues observed
+MCH-008,05-11-2025,Evening,89,66,2723,67,2.76,443.44,24,OP-002,13,3,High,226,95,Recent,1446.47,92,0,Quality issues observed
+MCH-003,14-04-2025,Evening,67,47,2592,79,9.13,423.78,86,OP-041,10,11,Medium,296,25,Recent,636.06,89,1,System running smoothly
+MCH-001,14-04-2025,Night,58,59,3606,86,4.95,151.1,75,OP-007,12,6,Medium,320,110,Recent,3333.12,79,0,Efficient production process
+MCH-003,08-02-2025,Night,74,39,1158,30,4.93,229.7,97,OP-032,11,3,Medium,190,69,Overdue,1663.47,81,1,System running smoothly
+MCH-005,17-07-2025,Night,89,68,3536,67,7.73,234.35,35,OP-004,2,8,Medium,510,57,Recent,3859.18,69,0,Machine requires maintenance
+MCH-015,14-05-2025,Morning,63,52,1685,67,1.97,490.2,100,OP-020,14,11,Low,107,99,Scheduled,1113.89,78,0,Minor vibration noticed
+MCH-014,08-03-2025,Evening,74,31,4313,50,5.13,131.4,66,OP-050,2,4,High,643,39,Scheduled,4511.15,86,0,Tool wear increasing
+MCH-003,28-06-2025,Evening,99,77,3841,77,4.58,409.62,8,OP-036,12,12,Medium,567,50,Recent,2662.61,81,0,System running smoothly
+MCH-001,11-02-2025,Night,71,70,2776,58,6.17,200.39,60,OP-032,8,10,High,419,4,Overdue,661.08,91,0,Machine requires maintenance
+MCH-005,15-01-2025,Evening,79,34,4953,34,10,378.89,52,OP-028,8,6,Medium,493,76,Scheduled,2064.14,79,0,Operator performed well
+MCH-014,21-04-2025,Evening,69,60,3052,78,7.81,239,17,OP-013,10,9,Low,368,31,Recent,1113.13,84,0,Excellent machine performance
+MCH-007,06-06-2025,Night,70,58,4667,39,4.28,310.26,42,OP-001,6,2,Medium,290,79,Recent,1078.46,87,0,Quality issues observed
+MCH-009,16-10-2025,Morning,93,21,2843,57,8.36,424.68,34,OP-035,13,2,Low,960,0,Recent,2581.21,80,1,Efficient production process
+MCH-015,19-08-2025,Morning,81,48,3408,50,2.12,411.87,62,OP-048,5,7,High,774,76,Recent,3392.27,83,0,Excellent machine performance
+MCH-015,06-06-2025,Morning,100,60,3506,79,0.79,439.89,97,OP-030,8,2,High,160,53,Recent,4566.93,74,1,Machine requires maintenance
+MCH-010,07-02-2025,Night,95,29,3295,36,2.44,76.83,77,OP-036,4,2,High,537,10,Scheduled,2560.59,78,0,Unexpected downtime occurred
+MCH-013,07-04-2025,Evening,98,21,2589,32,3.73,361.42,3,OP-025,11,4,Low,363,52,Overdue,4832.61,75,1,Operator performed well
+MCH-019,16-10-2025,Night,70,70,2696,74,5.35,112.99,92,OP-016,4,9,Medium,896,7,Scheduled,4714.01,75,0,Machine requires maintenance
+MCH-007,11-09-2025,Night,84,30,3993,76,6.34,237.12,40,OP-019,5,8,Medium,194,24,Recent,4338.81,74,0,Minor vibration noticed
+MCH-017,15-07-2025,Evening,81,32,3469,49,9.15,296.86,44,OP-001,1,2,High,652,39,Recent,2549.89,78,0,Production quality is good
+MCH-020,27-03-2025,Morning,79,29,2946,48,5.34,231.23,49,OP-005,1,8,Low,569,31,Scheduled,790.43,71,0,Machine requires maintenance
+MCH-004,18-11-2025,Morning,88,33,4809,64,5.26,283.83,78,OP-022,2,4,Medium,760,87,Recent,1167.73,72,0,System running smoothly
+MCH-005,10-01-2025,Night,98,37,3062,33,0.98,498.44,27,OP-024,14,2,Medium,815,27,Recent,3273.58,82,0,Machine requires maintenance
+MCH-007,05-01-2025,Morning,61,70,3783,34,0.83,110.85,41,OP-043,8,11,Low,878,77,Overdue,2166.6,70,0,System running smoothly
+MCH-013,03-05-2025,Night,90,73,4644,30,5.74,353.96,79,OP-045,7,10,Medium,613,108,Recent,819.33,68,0,Unexpected downtime occurred
+MCH-015,26-11-2025,Night,96,28,2145,33,4.66,228.2,75,OP-037,15,7,Medium,789,2,Overdue,2447.07,72,1,Quality issues observed
+MCH-011,19-12-2025,Evening,67,76,3324,41,8.47,109.85,68,OP-036,15,6,High,293,99,Recent,185.41,86,0,Tool wear increasing
+MCH-004,28-04-2025,Evening,70,58,2581,89,2.03,121.43,97,OP-036,10,10,High,581,90,Overdue,3696.09,87,1,Production quality is good
+MCH-013,21-10-2025,Evening,62,47,3500,56,0.74,477.17,0,OP-004,9,5,Medium,998,83,Scheduled,460.55,90,0,Unexpected downtime occurred
+MCH-007,08-06-2025,Night,70,22,4461,85,4.77,445.82,38,OP-036,5,11,Medium,435,110,Scheduled,3182.66,79,0,System running smoothly
+MCH-019,30-10-2025,Evening,57,39,4365,71,2.76,458.17,95,OP-018,2,1,Medium,534,78,Recent,3985.75,73,0,Tool wear increasing
+MCH-002,16-08-2025,Morning,95,25,4645,52,0.97,496.19,89,OP-050,7,2,High,295,61,Overdue,749.95,71,1,Minor vibration noticed
+MCH-010,31-12-2025,Morning,89,46,3645,54,7.38,143.74,16,OP-016,15,8,High,954,26,Overdue,2641.33,100,0,Excellent machine performance
+MCH-013,04-08-2025,Night,95,72,3493,50,1.56,209.95,90,OP-041,8,1,High,348,116,Scheduled,3917.43,69,1,Production quality is good
+MCH-006,03-07-2025,Night,56,21,3257,90,6.28,351.15,87,OP-018,12,3,High,597,44,Scheduled,1377.1,85,0,Efficient production process
+MCH-012,15-01-2025,Evening,72,48,4661,87,3.17,267.71,34,OP-022,7,2,Medium,311,104,Scheduled,898.29,86,0,Unexpected downtime occurred
+MCH-012,06-06-2025,Night,93,57,3761,81,2.15,238.28,45,OP-002,14,5,High,764,91,Recent,1750.41,100,0,Excellent machine performance
+MCH-020,16-05-2025,Night,81,22,3349,53,4.11,211.02,41,OP-021,7,4,Medium,769,24,Scheduled,2818.03,86,0,Excellent machine performance
+MCH-011,18-09-2025,Morning,60,35,2932,54,8.11,317.2,38,OP-036,12,7,Medium,565,105,Overdue,2918.87,80,1,Machine requires maintenance
+MCH-007,06-06-2025,Morning,71,49,4294,74,4.22,309.02,89,OP-044,15,5,High,973,60,Recent,741.29,94,0,Machine requires maintenance
+MCH-001,16-02-2025,Evening,71,59,2757,84,7.63,122.66,48,OP-039,14,8,Low,750,43,Recent,2342.09,82,0,Efficient production process
+MCH-001,20-11-2025,Night,92,21,3050,75,1.69,262.28,61,OP-047,5,4,Low,320,109,Scheduled,1414.58,52,0,Efficient production process
+MCH-020,28-11-2025,Night,74,36,1989,61,7.84,299.06,37,OP-039,2,12,Medium,372,96,Scheduled,4225.92,72,0,System running smoothly
+MCH-013,22-06-2025,Morning,71,60,2541,84,2.75,306.63,22,OP-029,6,6,Medium,253,45,Recent,1636.52,86,0,Efficient production process
+MCH-009,10-05-2025,Night,77,31,2116,61,6.94,144.55,21,OP-026,4,4,High,348,13,Recent,4209.65,89,0,Excellent machine performance
+MCH-003,05-04-2025,Morning,78,54,3567,34,5.87,384.02,3,OP-021,10,2,Low,378,7,Recent,2199.97,84,0,System running smoothly
+MCH-007,25-04-2025,Evening,62,62,4499,65,9.33,61.34,48,OP-017,2,1,Low,539,47,Scheduled,3660.27,75,0,Tool wear increasing
+MCH-006,31-08-2025,Morning,67,20,1492,75,4.18,209.67,58,OP-016,12,1,Low,915,13,Recent,2599.3,76,0,Quality issues observed
+MCH-008,19-10-2025,Night,51,74,4306,71,1.13,401.1,72,OP-031,9,8,Low,375,64,Scheduled,3147.62,61,0,Quality issues observed
+MCH-009,09-10-2025,Evening,78,64,1619,78,0.68,303.75,67,OP-009,7,4,Low,613,79,Recent,2037.25,70,0,Quality issues observed
+MCH-005,26-10-2025,Morning,70,34,4232,71,8.36,167.52,70,OP-031,6,5,Medium,187,81,Scheduled,3864.21,78,0,Production quality is good
+MCH-001,10-10-2025,Morning,64,45,4792,87,5.48,362.73,86,OP-014,12,11,Medium,898,6,Overdue,2183.43,84,1,Production quality is good
+MCH-019,10-03-2025,Evening,76,56,4823,68,7.86,305.33,1,OP-049,5,8,High,741,78,Recent,2341.56,93,0,Efficient production process
+MCH-010,28-05-2025,Evening,99,40,3378,45,2.73,408.31,48,OP-037,3,12,High,604,87,Recent,2636.63,85,0,Quality issues observed
+MCH-012,11-01-2025,Morning,80,68,3380,62,3.78,380.76,87,OP-002,12,7,Medium,689,48,Overdue,4175.94,76,1,Minor vibration noticed
+MCH-015,11-09-2025,Night,64,50,3097,78,0.79,324.55,94,OP-048,15,8,Low,871,114,Recent,3330.96,73,0,Machine requires maintenance
+MCH-009,26-11-2025,Morning,100,44,2546,50,9.63,269.68,30,OP-046,15,8,Low,340,54,Recent,1810.89,82,1,Minor vibration noticed
+MCH-020,26-12-2025,Evening,72,42,1862,90,6.84,109.93,39,OP-014,10,6,High,752,12,Overdue,3384.57,100,0,Quality issues observed
+MCH-017,07-02-2025,Morning,73,43,2691,38,9.37,167.6,47,OP-033,10,10,Medium,839,72,Overdue,3247.89,100,1,Quality issues observed
+MCH-017,14-05-2025,Evening,93,76,4563,35,3.02,238.59,50,OP-035,4,2,High,774,55,Scheduled,4661.99,71,0,Machine requires maintenance
+MCH-020,19-07-2025,Evening,62,57,2605,80,6.31,319.68,42,OP-039,3,6,High,335,55,Recent,4222.94,93,0,Quality issues observed
+MCH-012,23-01-2025,Night,71,47,4752,74,6.95,281.17,97,OP-047,12,1,High,227,14,Recent,3272.49,100,0,Unexpected downtime occurred
+MCH-007,30-10-2025,Evening,92,40,3319,64,3.52,179.68,54,OP-020,11,1,High,602,56,Recent,1773.38,88,0,Excellent machine performance
+MCH-002,12-12-2025,Evening,86,73,1579,68,8.56,52.91,87,OP-002,8,11,Medium,299,57,Scheduled,3919.92,69,1,System running smoothly
+MCH-003,29-10-2025,Night,82,62,2890,51,9.5,273.31,48,OP-041,3,3,Medium,642,34,Scheduled,2918.52,71,0,Machine requires maintenance
+MCH-017,29-12-2025,Evening,52,37,2275,70,8.91,178.53,89,OP-019,7,3,High,601,87,Overdue,4927.82,77,1,Quality issues observed
+MCH-005,06-08-2025,Night,68,55,3607,83,7.52,380.57,79,OP-037,7,11,Medium,749,96,Recent,1312.78,76,0,Production quality is good
+MCH-017,21-05-2025,Night,72,54,3743,34,3.14,60.78,56,OP-018,7,5,Low,591,15,Scheduled,490.31,78,0,Production quality is good
+MCH-017,14-04-2025,Evening,78,64,2855,71,3.18,313.17,76,OP-016,13,1,Medium,120,7,Recent,442.47,79,0,Excellent machine performance
+MCH-017,29-07-2025,Evening,79,74,4770,52,9.65,473.66,14,OP-004,7,10,Medium,333,92,Recent,3236.15,81,0,Production quality is good
+MCH-002,21-04-2025,Morning,88,28,4161,46,0.6,128.48,26,OP-012,14,6,High,813,86,Scheduled,4702.38,94,0,System running smoothly
+MCH-002,14-04-2025,Night,93,72,3493,41,7.3,262.24,67,OP-029,2,7,Medium,890,44,Recent,109.47,64,0,Operator performed well
+MCH-005,12-11-2025,Morning,96,57,4064,52,7.21,91.14,79,OP-007,10,10,Medium,742,94,Scheduled,3656.28,74,0,Operator performed well
+MCH-001,20-06-2025,Evening,74,77,2355,45,6.42,331.56,63,OP-014,3,12,High,515,39,Scheduled,3319.62,78,0,Operator performed well
+MCH-001,22-12-2025,Morning,86,49,2162,32,9.91,297.74,93,OP-012,10,11,High,247,112,Overdue,3688.29,85,1,Excellent machine performance
+MCH-019,20-11-2025,Night,96,79,1356,59,3.46,233.31,29,OP-035,9,3,Medium,128,53,Scheduled,1841.49,73,0,Excellent machine performance
+MCH-002,13-05-2025,Morning,57,63,2624,86,3.73,284.62,35,OP-005,3,4,Medium,460,118,Overdue,4120.43,75,0,System running smoothly
+MCH-012,20-10-2025,Night,91,53,3321,51,1.25,453.46,66,OP-017,2,10,Medium,407,13,Scheduled,319.06,72,0,Machine requires maintenance
+MCH-006,24-11-2025,Evening,65,51,4090,38,4.71,138.33,85,OP-042,9,11,Medium,982,58,Recent,3801.61,82,0,Efficient production process
+MCH-004,07-05-2025,Evening,57,22,3006,58,2.98,60.15,85,OP-032,13,10,Low,261,116,Scheduled,1408.65,67,0,Operator performed well
+MCH-011,16-04-2025,Night,50,22,3358,76,3.76,437.75,48,OP-010,10,12,Medium,968,93,Scheduled,2436.51,80,0,Production quality is good
+MCH-017,02-04-2025,Evening,93,47,1869,66,8.43,309.7,75,OP-043,9,10,High,951,52,Scheduled,4130.92,87,1,Minor vibration noticed
+MCH-006,14-10-2025,Evening,54,63,1885,52,9.39,450.8,54,OP-017,4,10,Medium,160,102,Scheduled,1429.66,65,0,Efficient production process
+MCH-005,20-02-2025,Evening,52,34,3001,42,2.26,318.63,84,OP-005,14,10,Medium,224,26,Recent,1007.52,81,0,System running smoothly
+MCH-020,29-01-2025,Evening,50,60,3201,61,4.04,414.57,55,OP-045,12,3,Low,555,46,Recent,3438.43,72,0,Machine requires maintenance
+MCH-002,23-10-2025,Night,53,42,2413,75,9.32,243.35,67,OP-042,9,1,Medium,170,79,Recent,2713.63,79,0,Production quality is good
+MCH-006,24-10-2025,Morning,89,59,2283,81,1.09,387.44,94,OP-009,3,8,High,937,114,Scheduled,2620.58,71,0,Quality issues observed
+MCH-011,02-08-2025,Morning,84,30,1619,76,1.38,460.87,43,OP-049,7,10,Medium,975,5,Scheduled,1358.17,78,0,Machine requires maintenance
+MCH-016,24-09-2025,Evening,81,67,1882,77,2.05,307.46,30,OP-033,7,10,Low,565,54,Scheduled,270.91,72,0,Operator performed well
+MCH-016,14-09-2025,Morning,91,51,1796,52,6.15,131.35,57,OP-036,15,2,Medium,342,96,Recent,2110.32,83,0,Operator performed well
+MCH-001,29-10-2025,Morning,83,77,4642,74,1.93,170.96,86,OP-036,11,1,High,589,43,Recent,622.14,86,0,Quality issues observed
+MCH-009,11-04-2025,Evening,92,78,3172,46,9.7,139.39,52,OP-018,8,8,Medium,860,17,Scheduled,4539.35,68,1,System running smoothly
+MCH-006,12-12-2025,Evening,74,76,4425,84,4.74,161.09,83,OP-009,10,7,Low,320,15,Scheduled,302.13,70,0,Tool wear increasing
+MCH-016,20-04-2025,Morning,59,73,2296,69,5.26,187.89,78,OP-029,15,7,Medium,572,11,Scheduled,2215.09,80,0,Machine requires maintenance
+MCH-003,01-07-2025,Night,70,55,1618,50,2.84,299.81,22,OP-050,4,4,High,632,19,Scheduled,356,100,0,Quality issues observed
+MCH-020,09-11-2025,Evening,95,79,2834,31,4.97,314.6,27,OP-014,3,11,Medium,593,44,Recent,568.16,72,0,System running smoothly
+MCH-004,01-01-2025,Night,88,52,1244,66,6.79,241.92,15,OP-025,3,9,Medium,998,63,Scheduled,3328.45,72,0,System running smoothly
+MCH-019,15-11-2025,Morning,76,43,3895,35,7.64,326.94,36,OP-015,15,6,Medium,181,103,Overdue,3270.85,91,0,Excellent machine performance
+MCH-003,24-02-2025,Evening,76,58,3497,73,7.66,86.71,20,OP-006,12,2,Medium,955,58,Scheduled,261.96,96,0,Machine requires maintenance
+MCH-019,29-05-2025,Night,51,53,1929,47,5.99,89.5,78,OP-042,5,1,High,978,92,Scheduled,105.54,80,0,Production quality is good
+MCH-020,05-11-2025,Evening,90,75,2270,59,9.09,127.32,16,OP-029,11,1,High,621,93,Scheduled,486.21,89,0,Tool wear increasing
+MCH-007,17-05-2025,Morning,97,47,1519,51,8.27,283.13,36,OP-015,15,9,Medium,111,89,Scheduled,3838.69,88,1,Unexpected downtime occurred
+MCH-020,21-07-2025,Night,62,56,4212,83,7.69,146.3,76,OP-029,14,4,Medium,362,21,Scheduled,2964.42,92,0,Minor vibration noticed
+MCH-009,09-11-2025,Morning,58,26,3409,62,1.03,177.48,18,OP-004,1,5,Low,756,96,Scheduled,286.78,68,0,Machine requires maintenance
+MCH-001,27-04-2025,Morning,85,23,1007,59,0.57,230.14,29,OP-018,10,3,Medium,548,116,Scheduled,2491.68,78,0,Efficient production process
+MCH-008,03-06-2025,Evening,71,56,3525,46,2.52,415.34,44,OP-050,3,4,Medium,291,102,Recent,3588.94,73,0,System running smoothly
+MCH-007,18-10-2025,Night,91,75,4423,72,6.8,56.24,17,OP-049,14,12,Low,861,46,Overdue,4357.86,70,1,Excellent machine performance
+MCH-018,04-03-2025,Morning,75,20,3019,61,4.41,342.22,77,OP-044,6,8,Low,213,28,Scheduled,4676.78,66,0,Quality issues observed
+MCH-008,01-09-2025,Morning,61,20,1494,71,4.32,350.99,61,OP-039,3,4,Low,125,85,Recent,1704.46,54,0,Operator performed well
+MCH-001,25-01-2025,Night,66,66,2629,80,8.9,409.4,35,OP-016,5,9,High,882,44,Scheduled,765.58,90,0,Quality issues observed
+MCH-011,31-03-2025,Morning,63,39,3880,43,9.01,469.74,99,OP-011,9,9,High,598,76,Recent,1260.94,84,1,Quality issues observed
+MCH-018,16-03-2025,Morning,63,38,4498,87,9.14,59.06,83,OP-014,2,6,High,607,8,Recent,3903.24,90,1,Tool wear increasing
+MCH-010,21-10-2025,Night,83,48,2062,39,3.48,119.2,51,OP-003,11,2,Low,644,23,Recent,4860.27,82,0,Machine requires maintenance
+MCH-003,29-07-2025,Night,69,29,3640,76,7.07,448.78,18,OP-050,2,12,High,161,14,Scheduled,2385.33,92,0,Quality issues observed
+MCH-007,13-12-2025,Night,60,79,1186,89,3.08,256.33,43,OP-042,12,10,Low,328,35,Overdue,1596.23,68,0,Tool wear increasing
+MCH-016,17-01-2025,Night,65,37,4667,80,2.31,304.07,6,OP-038,6,11,Medium,914,12,Scheduled,2203.03,86,0,Unexpected downtime occurred
+MCH-016,08-05-2025,Evening,100,47,4671,65,2.25,348.36,43,OP-045,6,7,High,706,90,Scheduled,1593.58,84,0,Production quality is good
+MCH-020,30-12-2025,Night,80,54,3801,63,3.75,355.58,67,OP-042,11,9,Medium,134,43,Scheduled,1356.79,83,0,Unexpected downtime occurred
+MCH-017,08-09-2025,Evening,55,62,2877,38,4.58,469.28,33,OP-018,11,6,Medium,804,100,Recent,3009.38,92,0,Machine requires maintenance
+MCH-002,28-06-2025,Evening,68,66,3140,71,8.39,498.63,65,OP-020,8,3,Low,555,70,Recent,177.11,71,0,Operator performed well
+MCH-001,01-07-2025,Evening,86,50,1085,57,1.64,374.07,68,OP-048,12,7,Low,687,71,Scheduled,1371.81,75,0,Unexpected downtime occurred
+MCH-016,01-06-2025,Morning,53,46,4115,40,7.48,179.25,54,OP-025,13,5,Medium,990,100,Overdue,3340.77,80,0,Tool wear increasing
+MCH-012,25-01-2025,Evening,96,30,1136,43,5.55,445.89,9,OP-038,11,1,Medium,601,104,Scheduled,257.11,86,0,Tool wear increasing
+MCH-005,29-06-2025,Evening,53,68,3468,68,3.24,72.15,95,OP-013,14,3,High,860,77,Scheduled,507.69,79,0,Minor vibration noticed
+MCH-005,17-07-2025,Morning,69,68,3121,84,5.18,153.99,41,OP-004,2,5,Medium,694,75,Overdue,1537.64,77,0,System running smoothly
+MCH-009,10-12-2025,Morning,59,57,4619,76,3.35,453.82,40,OP-014,9,7,Medium,124,35,Recent,4401.24,88,0,Efficient production process
+MCH-009,10-06-2025,Morning,73,24,2636,83,6.16,165.29,76,OP-033,15,3,Low,668,115,Scheduled,3847.94,76,0,Efficient production process
+MCH-003,26-06-2025,Night,84,27,4583,48,4.62,149.29,68,OP-028,2,6,Low,131,60,Scheduled,208.57,67,0,Machine requires maintenance
+MCH-019,12-10-2025,Morning,75,53,4227,83,2.06,112.16,9,OP-037,13,5,High,930,103,Scheduled,2558.39,100,0,System running smoothly
+MCH-016,04-03-2025,Morning,86,67,4326,44,1.61,436.6,9,OP-008,1,1,Low,111,80,Recent,1445.97,72,0,Minor vibration noticed
+MCH-016,30-05-2025,Evening,87,71,3218,57,5.69,275.03,90,OP-044,10,10,Medium,418,39,Scheduled,3278.36,67,0,Excellent machine performance
+MCH-003,03-06-2025,Morning,70,75,2751,53,9.07,353.7,59,OP-034,2,6,Low,944,116,Scheduled,3635.61,64,0,Quality issues observed
+MCH-020,05-06-2025,Night,89,31,3217,37,3.77,157.58,50,OP-044,12,8,High,703,92,Recent,4328.03,88,0,Unexpected downtime occurred
+MCH-001,18-02-2025,Morning,88,57,2787,72,7.46,391.12,20,OP-005,7,1,High,100,26,Scheduled,2429.54,88,0,System running smoothly
+MCH-020,03-12-2025,Night,70,20,1871,90,6.76,392,7,OP-005,8,2,Medium,534,0,Recent,4972.81,84,0,Quality issues observed
+MCH-011,25-03-2025,Morning,59,50,3369,38,9.35,190.67,64,OP-031,5,4,Medium,937,115,Overdue,4901.93,74,1,Excellent machine performance
+MCH-017,27-12-2025,Morning,87,23,4638,76,8.3,234.81,91,OP-045,6,12,Medium,235,33,Scheduled,4422.62,67,1,Operator performed well
+MCH-008,26-06-2025,Morning,95,68,3503,62,5.88,144.36,77,OP-009,12,2,Medium,295,67,Overdue,2916.86,73,1,Minor vibration noticed
+MCH-004,28-05-2025,Morning,53,64,1943,62,6.74,489.45,84,OP-042,1,11,Low,232,87,Recent,2050.23,57,0,Quality issues observed
+MCH-006,28-04-2025,Night,94,69,2626,48,9.03,340.52,29,OP-032,15,9,High,185,20,Recent,1885.49,91,1,Minor vibration noticed
+MCH-008,08-12-2025,Night,69,24,3837,32,4.3,470.54,84,OP-033,6,10,Low,575,32,Recent,159.41,75,0,Minor vibration noticed
+MCH-020,04-03-2025,Evening,66,49,3660,39,3.6,186.52,48,OP-003,12,8,High,906,6,Recent,1320.96,100,0,System running smoothly
+MCH-003,08-07-2025,Night,56,75,4226,69,0.6,401.85,8,OP-030,15,8,Medium,890,64,Recent,3622.16,91,0,Tool wear increasing
+MCH-016,26-12-2025,Morning,53,43,3936,76,8.35,394.64,16,OP-050,8,4,Low,423,104,Scheduled,3057.8,77,0,Production quality is good
+MCH-003,18-02-2025,Evening,78,78,1348,71,8.11,361.25,68,OP-012,13,5,Medium,279,2,Recent,4590.47,81,0,Machine requires maintenance
+MCH-018,23-11-2025,Evening,63,22,4522,30,1.49,484.54,57,OP-029,3,4,Medium,615,107,Scheduled,345.11,70,0,Efficient production process
+MCH-014,14-09-2025,Evening,52,30,4947,58,5.98,227.1,56,OP-003,11,9,Medium,737,50,Recent,860.86,77,0,Minor vibration noticed
+MCH-018,12-08-2025,Morning,73,64,2676,79,4.91,108.82,61,OP-026,1,2,Medium,274,78,Scheduled,3967.29,70,0,System running smoothly
+MCH-002,21-05-2025,Night,86,23,2196,63,1.63,352.27,94,OP-030,11,11,Medium,862,94,Scheduled,1856.69,66,0,System running smoothly
+MCH-003,03-08-2025,Morning,65,45,1009,80,9.82,378.19,51,OP-009,4,8,Medium,120,53,Scheduled,679.89,80,0,Quality issues observed
+MCH-016,30-07-2025,Evening,53,46,3787,42,2.54,308.78,60,OP-026,1,2,Low,204,79,Overdue,4982.61,61,0,Quality issues observed
+MCH-009,14-11-2025,Morning,73,65,4336,83,1.14,143.07,39,OP-002,14,1,Medium,677,73,Recent,3957.53,93,0,Unexpected downtime occurred
+MCH-004,01-02-2025,Morning,83,73,2461,30,6.15,277.01,37,OP-003,8,10,Medium,542,117,Scheduled,2102.83,73,0,Minor vibration noticed
+MCH-001,07-06-2025,Night,79,62,4831,63,7.52,190.49,42,OP-046,5,3,Medium,874,92,Scheduled,4134.4,75,0,Production quality is good
+MCH-004,12-10-2025,Night,67,46,4318,58,0.81,242.36,62,OP-004,1,9,Medium,148,58,Scheduled,3434.96,78,0,Machine requires maintenance
+MCH-001,01-11-2025,Evening,68,61,1666,77,6.76,340.35,18,OP-025,14,12,Medium,627,5,Scheduled,3970.88,99,0,Machine requires maintenance
+MCH-014,13-10-2025,Morning,80,70,3593,76,5.56,385.35,99,OP-013,8,3,High,244,28,Scheduled,4094.51,77,0,Operator performed well
+MCH-016,24-05-2025,Morning,68,69,2522,42,1.48,154.5,49,OP-039,9,9,High,439,16,Scheduled,515.17,94,0,Operator performed well
+MCH-020,19-01-2025,Night,98,25,3176,77,2.14,232.4,32,OP-044,10,7,Medium,861,116,Scheduled,3152.57,73,0,Unexpected downtime occurred
+MCH-008,18-01-2025,Morning,95,78,4743,78,5.9,171.12,12,OP-035,2,10,Medium,954,59,Overdue,133.25,65,1,Efficient production process
+MCH-007,14-09-2025,Morning,68,80,1600,82,3.32,139.38,77,OP-023,9,1,Medium,453,21,Overdue,312.94,75,0,Operator performed well
+MCH-003,19-03-2025,Morning,71,34,3652,90,9.41,402.52,96,OP-009,8,10,High,174,23,Recent,4529.5,92,1,Excellent machine performance
+MCH-017,24-06-2025,Night,73,72,1326,58,8.28,459.16,61,OP-002,7,5,Low,901,80,Recent,2685.06,66,0,Unexpected downtime occurred
+MCH-001,13-07-2025,Evening,94,49,4824,68,9.84,216.6,92,OP-041,3,9,Medium,893,84,Overdue,3705.92,66,1,Machine requires maintenance
+MCH-016,23-04-2025,Evening,61,61,4906,53,2.97,388.08,42,OP-044,2,12,High,677,50,Overdue,4208.65,78,0,Machine requires maintenance
+MCH-012,24-04-2025,Morning,79,56,1979,55,9.71,453.65,48,OP-031,7,3,Low,736,49,Recent,4752.98,78,0,Production quality is good
+MCH-019,10-08-2025,Evening,87,77,3451,46,4.6,430.76,35,OP-044,15,9,Low,418,10,Recent,4359.83,76,0,System running smoothly
+MCH-014,15-06-2025,Night,80,80,1628,36,3.8,132.27,9,OP-047,5,5,Medium,186,55,Overdue,2468.23,79,0,Excellent machine performance
+MCH-006,15-11-2025,Night,85,56,2629,42,0.98,480.33,94,OP-002,6,9,Medium,652,70,Scheduled,1746.25,69,0,Efficient production process
+MCH-006,12-05-2025,Evening,68,61,4746,34,1,219.5,5,OP-032,4,10,High,797,41,Recent,857.02,96,0,Quality issues observed
+MCH-013,21-09-2025,Evening,97,79,4682,55,7.07,202.66,56,OP-018,2,6,High,965,38,Scheduled,2061.58,71,0,Unexpected downtime occurred
+MCH-019,24-02-2025,Morning,94,56,4696,78,4.85,78.09,0,OP-013,9,9,Low,991,68,Overdue,1895.82,76,1,Operator performed well
+MCH-008,25-12-2025,Evening,85,54,4430,32,2.65,268.78,70,OP-046,3,7,Low,946,107,Overdue,2841.92,54,0,Tool wear increasing
+MCH-002,11-05-2025,Morning,79,42,4674,36,6.33,99.06,57,OP-005,12,7,Medium,877,47,Scheduled,3361,93,0,Production quality is good
+MCH-001,15-10-2025,Morning,98,25,4929,87,2.9,161.84,90,OP-042,14,8,Medium,882,56,Scheduled,4893.79,73,1,Machine requires maintenance
+MCH-015,23-09-2025,Night,82,23,3765,78,5.99,192.62,20,OP-044,7,7,Medium,141,20,Recent,3669.09,84,0,Tool wear increasing
+MCH-001,11-06-2025,Night,67,37,4088,68,3.91,413.97,91,OP-010,14,12,Low,192,81,Overdue,3254.37,80,1,Unexpected downtime occurred
+MCH-005,28-03-2025,Night,98,79,1273,82,8.32,443.97,79,OP-043,8,9,Medium,796,98,Recent,1741.95,60,1,Minor vibration noticed
+MCH-016,24-02-2025,Night,77,28,1684,30,8.3,186.11,55,OP-025,2,11,Medium,826,19,Overdue,269.07,77,1,Efficient production process
+MCH-019,15-10-2025,Evening,96,68,1115,78,5.03,436.41,86,OP-034,14,9,Medium,606,14,Recent,1511.81,73,1,Minor vibration noticed
+MCH-004,27-06-2025,Night,60,48,1860,46,3.83,435.75,19,OP-037,6,6,Medium,628,68,Overdue,3865.39,88,0,Unexpected downtime occurred
+MCH-003,15-12-2025,Evening,94,32,3003,72,3.94,394.09,53,OP-030,11,7,Medium,364,76,Recent,1105.83,78,0,Minor vibration noticed
+MCH-017,08-01-2025,Night,82,78,1692,54,8.15,116.01,24,OP-007,8,2,Medium,725,50,Scheduled,3589.72,77,0,Efficient production process
+MCH-017,17-11-2025,Evening,66,66,4162,88,3.62,360.65,27,OP-006,7,9,Low,391,75,Recent,2940.92,75,0,System running smoothly
+MCH-012,09-11-2025,Morning,55,71,2105,90,2.49,475.26,4,OP-003,11,12,Low,563,61,Scheduled,942.1,74,0,Unexpected downtime occurred
+MCH-014,04-09-2025,Evening,53,36,3371,32,1.3,357.14,20,OP-013,3,1,Medium,903,118,Overdue,1381.96,76,0,Tool wear increasing
+MCH-006,19-11-2025,Evening,69,64,4008,44,4.93,199.23,17,OP-003,1,1,Medium,659,84,Scheduled,2531.89,80,0,Minor vibration noticed
+MCH-003,12-09-2025,Night,97,51,3161,58,5.08,275.26,46,OP-026,14,3,Medium,918,36,Scheduled,2150.04,87,0,Efficient production process
+MCH-009,24-11-2025,Evening,96,67,2792,82,8.49,340.58,69,OP-024,6,12,Medium,196,5,Recent,3914.96,76,1,Operator performed well
+MCH-005,23-02-2025,Morning,76,41,4129,72,2.6,279.76,56,OP-006,8,6,Medium,986,70,Overdue,3698.58,84,0,Quality issues observed
+MCH-017,06-09-2025,Morning,64,23,1153,61,4.12,103.98,92,OP-043,6,5,High,194,25,Scheduled,2915.42,81,0,Efficient production process
+MCH-014,27-08-2025,Night,55,24,2900,55,8.18,190.43,18,OP-049,5,2,Medium,425,105,Scheduled,4129.15,71,0,Production quality is good
+MCH-003,17-08-2025,Morning,96,56,2427,89,8.32,411.08,96,OP-042,11,9,Low,173,111,Scheduled,2857.08,68,1,Quality issues observed
+MCH-001,08-03-2025,Evening,63,60,4699,45,4.15,437.64,64,OP-012,12,10,Low,435,7,Scheduled,4825.51,73,0,Operator performed well
+MCH-020,20-02-2025,Morning,60,68,4926,54,4.86,111.79,2,OP-049,8,4,Medium,167,72,Scheduled,1164.4,86,0,Excellent machine performance
+MCH-001,07-04-2025,Night,88,32,2289,83,3.38,478.57,41,OP-036,2,4,Medium,857,90,Scheduled,3599.25,68,0,Tool wear increasing
+MCH-003,02-04-2025,Evening,58,53,1314,57,9.36,197.97,20,OP-002,15,5,Low,176,3,Scheduled,1912.73,90,0,Machine requires maintenance
+MCH-018,21-09-2025,Night,75,64,4786,38,1.63,348.04,98,OP-011,12,8,Medium,307,20,Overdue,1466.93,76,1,Operator performed well
+MCH-010,18-10-2025,Evening,65,41,2064,85,9.37,388.32,39,OP-039,15,10,Low,983,30,Overdue,983.9,93,1,System running smoothly
+MCH-003,06-04-2025,Morning,54,72,1104,85,7,415.38,66,OP-034,1,4,Medium,865,20,Recent,2807.27,62,0,Quality issues observed
+MCH-008,29-03-2025,Night,59,78,2924,30,5.55,475.59,24,OP-026,1,5,Medium,320,103,Recent,1155.8,73,0,System running smoothly
+MCH-014,19-03-2025,Night,99,42,2913,58,0.81,190.81,54,OP-018,15,12,High,361,24,Recent,1081.72,90,0,Quality issues observed
+MCH-018,15-10-2025,Evening,52,70,2216,86,5.02,436.33,83,OP-021,14,4,Low,509,102,Recent,4953.61,70,0,Production quality is good
+MCH-015,30-04-2025,Night,62,22,2424,51,4.37,109.26,51,OP-036,4,6,High,430,14,Scheduled,4028.56,81,0,Excellent machine performance
+MCH-002,29-10-2025,Evening,92,61,4349,45,2.03,367.27,43,OP-040,6,12,High,443,116,Overdue,3766.56,77,1,Machine requires maintenance
+MCH-010,14-06-2025,Evening,98,53,3401,70,6.74,383.89,97,OP-046,13,3,Medium,870,34,Recent,3990.9,76,1,Production quality is good
+MCH-002,01-07-2025,Evening,79,51,4063,80,9.73,354.98,84,OP-044,9,8,Low,919,48,Scheduled,4847.72,69,1,Operator performed well
+MCH-017,11-08-2025,Evening,94,64,2772,73,5.84,163.54,55,OP-022,1,6,Medium,173,42,Overdue,2909.06,62,1,System running smoothly
+MCH-008,07-11-2025,Morning,55,70,2960,80,7.29,442.87,54,OP-030,12,10,High,736,40,Overdue,1179.19,85,0,Quality issues observed
+MCH-001,07-01-2025,Evening,66,77,3780,83,1.15,125.99,86,OP-050,1,5,High,799,36,Scheduled,4324.83,75,0,Operator performed well
+MCH-009,26-11-2025,Night,94,68,2603,70,4.47,74.14,69,OP-043,13,2,Medium,353,56,Scheduled,3739.38,76,0,Efficient production process
+MCH-011,20-09-2025,Morning,100,40,1708,36,1.61,372.86,76,OP-030,13,10,High,932,41,Scheduled,2130.11,87,0,Excellent machine performance
+MCH-016,10-06-2025,Night,68,65,4327,43,6.32,263.96,86,OP-008,5,10,Low,919,46,Recent,2420.49,65,0,Tool wear increasing
+MCH-007,31-05-2025,Morning,91,63,1650,58,9.42,432.09,72,OP-034,10,7,Low,846,91,Recent,2115.14,67,1,Efficient production process
+MCH-010,26-03-2025,Evening,84,40,3871,48,6.79,222.53,80,OP-047,5,2,High,861,60,Recent,4656.72,86,0,System running smoothly
+MCH-003,27-05-2025,Morning,95,63,1946,48,1.23,125.73,65,OP-009,5,1,High,431,13,Recent,1783.3,81,0,Excellent machine performance
+MCH-018,22-04-2025,Morning,75,30,1660,31,3.87,426.4,18,OP-020,10,7,Medium,497,67,Overdue,4821.07,89,0,Excellent machine performance
+MCH-013,05-02-2025,Night,100,58,3146,70,5.73,297.01,82,OP-040,6,5,High,444,52,Scheduled,4560.33,70,1,Operator performed well
+MCH-007,12-10-2025,Night,54,23,3635,74,4.33,135.14,6,OP-025,8,1,High,683,83,Scheduled,3189.55,82,0,Efficient production process
+MCH-004,07-07-2025,Evening,78,70,3329,44,8.42,374.17,62,OP-019,3,4,High,846,33,Scheduled,2941.13,80,0,Operator performed well
+MCH-013,23-03-2025,Morning,86,20,4954,32,8.24,280,41,OP-005,9,12,High,935,75,Recent,1913.44,77,0,Operator performed well
+MCH-020,02-01-2025,Morning,69,47,3450,40,6.31,321.94,41,OP-011,13,4,High,767,96,Scheduled,189.86,100,0,Operator performed well
+MCH-001,30-10-2025,Morning,98,43,2132,82,4.05,257.4,58,OP-015,1,10,Low,554,23,Overdue,725.35,67,1,System running smoothly
+MCH-008,16-07-2025,Evening,70,80,1699,75,2.93,422.92,19,OP-008,4,7,High,214,19,Recent,3795.73,84,0,Quality issues observed
+MCH-014,11-01-2025,Evening,59,54,3246,59,1.51,423.3,72,OP-019,9,9,Low,412,68,Recent,2410.55,66,0,Quality issues observed
+MCH-016,22-08-2025,Evening,54,32,4374,86,3.87,369.22,16,OP-023,15,2,High,327,101,Scheduled,834.21,100,0,System running smoothly
+MCH-014,14-07-2025,Evening,85,66,3038,69,4.43,97.43,26,OP-027,14,12,Medium,933,29,Scheduled,1393.41,78,0,Machine requires maintenance
+MCH-012,29-04-2025,Evening,55,53,3374,47,6.92,427.48,46,OP-040,8,1,Medium,957,87,Scheduled,4744.4,81,0,Tool wear increasing
+MCH-019,20-01-2025,Night,75,30,3201,80,6.75,351.96,1,OP-032,10,2,Medium,344,106,Scheduled,1898.95,96,0,Production quality is good
+MCH-015,18-09-2025,Morning,53,55,1551,77,1.17,363.66,62,OP-026,9,7,Low,917,103,Scheduled,4547.64,65,0,Tool wear increasing
+MCH-002,20-10-2025,Morning,88,70,4716,31,4.25,213.34,61,OP-027,1,10,Medium,625,6,Recent,1592.72,63,0,System running smoothly
+MCH-002,13-09-2025,Morning,88,80,1404,61,2.23,445.68,99,OP-019,9,6,High,627,35,Recent,2761.78,77,0,Minor vibration noticed
+MCH-019,10-08-2025,Morning,99,36,1461,37,1.99,376.42,18,OP-050,3,4,High,526,37,Scheduled,200.34,78,0,Production quality is good
+MCH-017,14-08-2025,Morning,84,54,3179,51,8.36,100.67,16,OP-042,11,1,Medium,141,79,Overdue,2657.19,92,1,Machine requires maintenance
+MCH-020,22-02-2025,Morning,50,79,3838,35,0.9,233.5,68,OP-029,12,1,High,564,51,Overdue,3221.02,77,0,Unexpected downtime occurred
+MCH-010,21-12-2025,Morning,73,37,1873,41,4.48,448.87,38,OP-039,10,5,High,721,14,Overdue,1248.09,100,0,Production quality is good
+MCH-006,08-12-2025,Morning,85,59,1083,76,2.1,71.24,81,OP-041,9,1,Medium,377,45,Scheduled,2936.79,79,0,Excellent machine performance
+MCH-015,30-12-2025,Night,55,41,2422,86,8.85,482.64,70,OP-033,1,12,Low,935,22,Scheduled,3271.12,65,0,System running smoothly
+MCH-011,07-10-2025,Morning,90,76,3801,69,5.79,355.62,80,OP-019,1,7,High,118,11,Scheduled,3465.74,76,0,Unexpected downtime occurred
+MCH-005,22-03-2025,Night,95,43,3675,65,2.7,334.12,38,OP-037,9,11,Medium,165,92,Overdue,3904.38,84,1,Tool wear increasing
+MCH-001,21-07-2025,Evening,93,77,4180,44,5.27,171.75,35,OP-019,11,1,High,266,43,Recent,1625.56,86,0,Unexpected downtime occurred
+MCH-008,07-06-2025,Morning,80,38,1220,57,7.45,161.96,39,OP-033,14,1,High,684,111,Scheduled,2882.11,90,0,System running smoothly
+MCH-012,30-04-2025,Evening,69,56,4975,81,9.6,473.93,44,OP-047,6,2,High,502,14,Scheduled,4909.74,91,0,Tool wear increasing
+MCH-012,28-02-2025,Evening,73,58,3600,86,2.59,184.22,3,OP-016,4,11,Medium,921,92,Scheduled,4500.91,89,0,System running smoothly
+MCH-005,03-08-2025,Evening,74,40,2391,78,8.92,398.98,24,OP-023,7,12,Medium,508,108,Recent,4768.06,81,0,Efficient production process
+MCH-007,08-05-2025,Night,85,27,4218,74,9.38,226.9,68,OP-007,5,10,Medium,211,106,Scheduled,1992.07,66,0,Minor vibration noticed
+MCH-004,12-08-2025,Evening,70,47,1111,47,9.21,112.66,29,OP-026,10,3,Medium,373,48,Scheduled,3955.95,91,0,Machine requires maintenance
+MCH-006,28-07-2025,Evening,79,24,1614,31,6.54,54.82,75,OP-032,14,11,Low,506,20,Scheduled,3137.5,78,0,Machine requires maintenance
+MCH-013,25-04-2025,Evening,73,36,2581,42,6.48,294.92,67,OP-012,7,1,Medium,472,14,Scheduled,505.4,88,0,Excellent machine performance
+MCH-020,28-07-2025,Morning,93,56,3971,74,4.33,489.1,87,OP-008,8,9,Medium,696,13,Recent,4137.5,77,1,Minor vibration noticed
+MCH-015,14-01-2025,Morning,91,55,4565,83,7.65,216.11,28,OP-005,8,10,High,750,41,Overdue,3417.8,87,1,Minor vibration noticed
+MCH-003,09-01-2025,Night,79,73,4576,44,5.55,210.74,72,OP-042,1,8,Low,138,107,Scheduled,1074.7,57,0,Excellent machine performance
+MCH-008,09-02-2025,Night,71,38,1474,49,6.94,204.84,67,OP-028,8,5,Medium,204,79,Scheduled,490.72,80,0,Tool wear increasing
+MCH-020,25-08-2025,Morning,77,46,3883,58,4.57,284.24,50,OP-005,6,11,Low,423,14,Recent,4201.41,77,0,Excellent machine performance
+MCH-016,08-10-2025,Night,56,72,2913,88,7.45,248.3,23,OP-049,4,2,Low,892,105,Recent,486.62,66,0,Tool wear increasing
+MCH-013,25-12-2025,Morning,84,53,1270,71,8.33,445.96,13,OP-026,13,5,Low,513,62,Scheduled,547.63,89,0,Excellent machine performance
+MCH-018,20-07-2025,Evening,77,30,3468,58,1.89,277.48,68,OP-005,14,6,High,528,67,Scheduled,2194.3,85,0,Production quality is good
+MCH-010,03-09-2025,Evening,63,73,2920,32,8.41,278.49,17,OP-022,12,1,Low,734,26,Scheduled,760.51,82,0,Production quality is good
+MCH-019,05-10-2025,Night,59,64,3754,48,5.63,112.27,41,OP-015,8,11,High,829,86,Recent,4576.98,93,0,Efficient production process
+MCH-017,23-08-2025,Morning,65,66,2390,32,8.52,492.23,56,OP-013,3,4,Medium,988,92,Overdue,2404.39,73,1,Quality issues observed
+MCH-019,04-01-2025,Morning,65,31,4351,83,4.6,162.49,82,OP-028,13,9,High,160,104,Scheduled,2888.84,90,0,Excellent machine performance
+MCH-005,03-06-2025,Night,80,73,4354,43,4.1,83.01,11,OP-033,4,2,High,711,52,Recent,4647.72,84,0,Minor vibration noticed
+MCH-009,29-01-2025,Morning,91,40,1039,69,9.19,348.42,81,OP-043,15,5,High,406,51,Scheduled,2698.29,97,1,Production quality is good
+MCH-012,19-04-2025,Evening,74,73,2982,88,2.89,317.91,16,OP-023,6,1,High,453,62,Overdue,1832.6,88,0,Operator performed well
+MCH-001,08-04-2025,Night,62,30,3236,84,8.52,236.82,29,OP-033,11,4,High,492,72,Scheduled,4006.06,95,0,Tool wear increasing
+MCH-001,03-08-2025,Night,55,58,4235,33,5.1,239.99,87,OP-043,7,4,High,303,52,Recent,2269.97,79,0,Production quality is good
+MCH-015,20-10-2025,Morning,93,47,1993,88,5.38,403.28,74,OP-018,4,6,Medium,357,56,Scheduled,1660.5,72,0,Production quality is good
+MCH-002,16-03-2025,Night,58,24,3012,89,3.43,138.07,98,OP-050,4,10,Low,585,119,Recent,3643.82,61,0,System running smoothly
+MCH-016,22-11-2025,Morning,94,36,4607,81,5.94,419.11,22,OP-030,7,9,Medium,616,51,Recent,4027.87,77,0,Tool wear increasing
+MCH-008,26-05-2025,Morning,85,75,3583,40,3.59,341.94,80,OP-026,6,3,Medium,545,106,Recent,3979.41,65,0,Machine requires maintenance
+MCH-013,08-05-2025,Morning,92,39,4075,87,0.87,238.54,0,OP-016,13,9,Medium,808,42,Scheduled,4890.6,94,0,Unexpected downtime occurred
+MCH-001,07-12-2025,Morning,69,60,4906,60,3.08,256.11,78,OP-013,11,6,Medium,279,6,Recent,3954.67,83,0,Tool wear increasing
+MCH-016,11-02-2025,Morning,67,65,1289,72,0.56,165.49,31,OP-039,8,7,High,441,116,Overdue,3872.67,90,0,Efficient production process
+MCH-007,22-12-2025,Night,92,77,3480,61,9.79,388.45,8,OP-033,1,12,High,232,41,Recent,4301.68,85,1,System running smoothly
+MCH-005,10-02-2025,Evening,70,31,3518,56,9.67,280.79,14,OP-026,10,10,Medium,542,3,Recent,100.91,88,0,Tool wear increasing
+MCH-003,03-02-2025,Evening,53,25,4252,59,4.25,194.38,27,OP-048,13,2,Medium,935,68,Scheduled,1875.91,84,0,Tool wear increasing
+MCH-012,17-01-2025,Night,99,36,4319,72,7.42,318.22,23,OP-001,11,11,High,352,4,Recent,3714.26,94,0,Quality issues observed
+MCH-016,14-06-2025,Night,82,70,3675,31,3.79,498.08,59,OP-049,7,10,Medium,364,74,Scheduled,3038.62,72,0,System running smoothly
+MCH-019,02-06-2025,Evening,76,38,1278,78,6.88,245.87,34,OP-038,12,6,High,192,104,Recent,970.1,100,0,Tool wear increasing
+MCH-005,17-03-2025,Evening,56,45,3924,38,8.15,464.31,85,OP-002,7,6,Medium,761,91,Recent,1588.29,78,1,Unexpected downtime occurred
+MCH-014,28-03-2025,Evening,55,67,1580,57,9.49,205.26,26,OP-049,11,2,Medium,510,79,Recent,1750.28,79,0,Unexpected downtime occurred
+MCH-005,27-04-2025,Evening,64,63,1862,60,4.3,74.63,82,OP-006,7,2,Medium,237,40,Scheduled,2882.36,67,0,Operator performed well
+MCH-015,28-12-2025,Evening,67,63,1253,89,7.94,141.91,75,OP-046,7,2,High,307,117,Recent,4174.83,84,0,System running smoothly
+MCH-017,08-12-2025,Morning,81,71,1180,63,3.03,238.41,19,OP-050,10,10,Medium,736,93,Scheduled,4669.21,79,0,Machine requires maintenance
+MCH-014,27-01-2025,Night,60,51,4901,90,9.91,148.84,64,OP-038,14,12,Low,845,3,Scheduled,3775.45,88,0,Tool wear increasing
+MCH-020,09-11-2025,Morning,69,25,1680,85,0.74,50.1,84,OP-042,10,1,Medium,672,1,Scheduled,4230.46,82,0,Quality issues observed
+MCH-005,14-10-2025,Evening,73,74,1824,44,6.23,461.75,48,OP-024,8,5,Medium,406,109,Scheduled,2403.47,75,0,Quality issues observed
+MCH-012,14-05-2025,Evening,64,77,4580,77,6.77,429.75,0,OP-018,9,8,High,365,66,Scheduled,2009.9,91,0,Minor vibration noticed
+MCH-016,07-08-2025,Evening,97,55,4832,54,7.04,384.03,9,OP-027,9,2,High,745,113,Overdue,2024.27,92,1,Machine requires maintenance
+MCH-016,17-06-2025,Morning,56,57,1699,65,1.64,125.52,46,OP-041,2,5,Medium,417,20,Recent,3118.59,77,0,Quality issues observed
+MCH-007,08-04-2025,Morning,70,30,3613,37,9.42,104.16,58,OP-008,13,12,Medium,212,69,Recent,708.76,96,0,Unexpected downtime occurred
+MCH-004,25-09-2025,Evening,91,52,2349,38,2.22,80.42,95,OP-028,13,8,Medium,1000,42,Recent,2939.52,78,1,Minor vibration noticed
+MCH-001,25-08-2025,Morning,75,43,2380,87,6.42,375.81,61,OP-010,7,10,High,477,116,Recent,3359.15,92,0,Excellent machine performance
+MCH-005,05-11-2025,Morning,93,42,4896,87,2.62,467.96,85,OP-017,7,5,High,553,81,Recent,2250.65,83,1,Quality issues observed
+MCH-010,22-06-2025,Evening,63,34,2673,66,3.42,243.74,17,OP-029,4,2,Medium,290,107,Scheduled,4770.52,83,0,Efficient production process
+MCH-005,09-07-2025,Morning,86,46,3727,77,5.69,103.61,45,OP-006,9,3,High,990,68,Scheduled,3080.25,90,0,System running smoothly
+MCH-004,02-05-2025,Night,70,30,3438,74,4.46,280.58,31,OP-014,8,6,Medium,539,8,Overdue,1178,92,0,Quality issues observed
+MCH-002,15-02-2025,Night,67,76,2638,68,2.02,206.97,26,OP-022,12,11,High,286,83,Recent,2448.16,93,0,Production quality is good
+MCH-020,05-03-2025,Night,54,70,2957,61,2.12,218.67,91,OP-006,1,11,High,930,27,Recent,3409.48,70,0,Machine requires maintenance
+MCH-010,10-05-2025,Night,52,69,4156,87,4.47,329.6,17,OP-026,2,5,High,466,25,Overdue,1685.78,79,0,Production quality is good
+MCH-019,06-11-2025,Evening,72,36,4388,81,7.69,373.42,38,OP-039,13,11,High,188,81,Overdue,490.24,92,0,Operator performed well
+MCH-001,29-12-2025,Evening,75,70,1211,46,9.03,99.77,48,OP-012,15,4,Medium,286,82,Scheduled,2958.83,92,0,Quality issues observed
+MCH-005,12-07-2025,Evening,86,72,2538,64,1.3,66.02,92,OP-035,13,4,High,918,2,Scheduled,4744.56,87,0,Excellent machine performance
+MCH-013,03-11-2025,Night,73,33,1383,66,4.23,497.45,81,OP-014,2,5,Medium,231,72,Overdue,2476.85,66,1,Production quality is good
+MCH-004,30-06-2025,Night,98,46,2714,48,1.45,154.73,43,OP-022,12,2,Medium,971,99,Scheduled,4539.93,84,0,Production quality is good
+MCH-016,19-10-2025,Morning,68,37,1341,73,0.66,74.22,71,OP-023,12,9,Medium,734,94,Recent,4191.62,91,0,Machine requires maintenance
+MCH-016,09-10-2025,Morning,100,47,2838,58,6.79,135.44,53,OP-048,11,2,High,659,48,Overdue,822.32,91,1,Minor vibration noticed
+MCH-002,29-01-2025,Night,74,70,2987,88,6.22,67.53,94,OP-007,15,10,Low,899,16,Scheduled,3570.03,72,0,Excellent machine performance
+MCH-017,29-05-2025,Night,70,66,1843,36,2.05,226.31,33,OP-040,15,2,Medium,475,62,Recent,2233.78,91,0,Production quality is good
+MCH-020,24-09-2025,Night,61,66,4109,57,2.72,411.08,70,OP-050,8,10,Medium,790,54,Scheduled,1326.21,74,0,Tool wear increasing
+MCH-012,23-10-2025,Night,90,23,2534,38,0.73,203.56,35,OP-025,15,9,Low,791,22,Scheduled,3466,82,0,Excellent machine performance
+MCH-018,11-01-2025,Morning,82,26,1419,57,8.43,249.88,17,OP-013,1,3,Low,198,33,Overdue,3739.04,70,1,Tool wear increasing
+MCH-003,13-06-2025,Night,99,64,3798,35,9.76,354.01,37,OP-021,4,10,High,941,104,Recent,981.49,86,1,Quality issues observed
+MCH-001,23-04-2025,Morning,53,54,4240,58,1.79,279,58,OP-041,10,7,High,133,104,Overdue,4580.78,80,0,Production quality is good
+MCH-001,06-07-2025,Night,91,67,2988,87,2.7,437.65,8,OP-010,12,4,Medium,681,68,Scheduled,3780.62,85,0,Production quality is good
+MCH-019,22-10-2025,Night,56,28,2932,46,8.75,439.72,72,OP-009,5,6,High,270,14,Scheduled,4673.54,74,0,Unexpected downtime occurred
+MCH-011,20-08-2025,Night,71,27,4414,45,9.3,54.46,71,OP-015,9,4,High,465,46,Recent,1653.66,92,0,Unexpected downtime occurred
+MCH-005,15-08-2025,Morning,82,71,2849,52,4.49,400.12,50,OP-002,7,10,Medium,883,2,Scheduled,4702.74,82,0,Machine requires maintenance
+MCH-012,06-11-2025,Morning,66,64,1305,60,0.98,257.33,34,OP-025,8,7,High,158,82,Overdue,1905.74,97,0,System running smoothly
+MCH-003,08-04-2025,Evening,73,36,4613,32,0.87,494.98,81,OP-013,14,1,High,280,27,Recent,364.45,98,0,System running smoothly
+MCH-001,24-02-2025,Night,83,36,3749,50,5.95,267.45,4,OP-034,11,3,Medium,118,2,Recent,3838.55,87,0,Minor vibration noticed
+MCH-001,21-04-2025,Evening,77,68,1868,55,4.23,494.1,13,OP-034,9,3,Medium,325,101,Scheduled,3547.19,84,0,Machine requires maintenance
+MCH-008,01-06-2025,Evening,92,52,3584,65,0.77,389.56,91,OP-035,13,1,High,572,3,Scheduled,3029.76,91,1,System running smoothly
+MCH-010,03-09-2025,Morning,90,51,2135,71,6.04,161.87,29,OP-038,7,6,Medium,194,87,Recent,2500.48,76,0,Machine requires maintenance
+MCH-011,10-03-2025,Morning,88,27,2434,66,0.61,292.28,3,OP-003,5,11,Low,980,30,Scheduled,257.61,72,0,Production quality is good
+MCH-012,08-11-2025,Evening,71,38,1205,82,7.98,496.46,38,OP-042,13,9,Medium,396,44,Scheduled,3160.53,90,0,Unexpected downtime occurred
+MCH-013,16-10-2025,Night,98,57,4256,51,3.41,435.89,83,OP-006,15,8,Medium,692,58,Recent,2142.49,75,1,Unexpected downtime occurred
+MCH-012,07-09-2025,Morning,66,22,4453,71,0.88,93.82,63,OP-048,5,11,High,274,44,Scheduled,2845.03,87,0,Unexpected downtime occurred
+MCH-014,05-02-2025,Night,83,78,1495,41,6.09,367.87,24,OP-049,10,7,Medium,321,74,Recent,2203.67,82,0,System running smoothly
+MCH-002,27-08-2025,Night,55,24,4450,71,4.28,205.51,27,OP-019,11,10,Medium,714,36,Scheduled,4833.68,79,0,Excellent machine performance
+MCH-019,28-05-2025,Evening,95,32,4118,90,9.75,53.14,75,OP-003,6,8,Medium,153,64,Scheduled,3060.13,66,1,Efficient production process
+MCH-018,15-08-2025,Evening,55,66,2909,42,5.67,231.57,65,OP-018,5,6,Medium,794,8,Scheduled,3771.26,74,0,Production quality is good
+MCH-003,01-09-2025,Evening,83,65,4811,40,3.11,155.64,77,OP-039,13,9,Medium,962,16,Recent,4688.1,83,0,Quality issues observed
+MCH-017,03-12-2025,Evening,50,80,4622,83,7.24,418.49,21,OP-009,12,3,Medium,502,117,Recent,2998.84,74,0,Machine requires maintenance
+MCH-008,31-12-2025,Morning,59,50,4599,45,3.08,201.8,30,OP-012,11,10,High,417,64,Overdue,159.11,100,0,Unexpected downtime occurred
+MCH-010,20-07-2025,Morning,70,74,3551,37,9.09,422.39,22,OP-005,9,10,Low,966,2,Scheduled,268.03,81,0,Unexpected downtime occurred
+MCH-002,03-06-2025,Evening,54,35,2045,69,4.06,50.27,47,OP-003,3,9,Medium,448,110,Scheduled,3541.46,61,0,Unexpected downtime occurred
+MCH-019,14-03-2025,Morning,51,69,1212,88,5.72,188.52,19,OP-011,3,4,Medium,542,25,Scheduled,1467.52,72,0,Production quality is good
+MCH-009,20-07-2025,Evening,71,51,1309,86,0.98,158.52,37,OP-030,15,7,Medium,932,52,Scheduled,2938.96,95,0,Unexpected downtime occurred
+MCH-007,23-10-2025,Night,97,41,3708,69,4.55,155.11,54,OP-004,7,9,Medium,679,30,Recent,1091.16,80,0,Minor vibration noticed
+MCH-004,17-01-2025,Night,51,48,2991,74,8.41,80.68,67,OP-005,7,2,Medium,639,25,Recent,1424.22,81,0,Machine requires maintenance
+MCH-018,09-05-2025,Night,59,41,3800,88,8.15,134.21,78,OP-001,6,2,High,885,22,Recent,2572.74,80,0,Production quality is good
+MCH-013,05-08-2025,Evening,83,62,1271,31,2.63,300,87,OP-027,3,9,Medium,381,29,Scheduled,4880.29,71,0,Machine requires maintenance
+MCH-011,02-03-2025,Night,65,22,4642,59,2.65,181.11,88,OP-028,14,12,High,459,9,Recent,3119.73,92,0,Tool wear increasing
+MCH-004,14-04-2025,Morning,97,73,2822,59,8.26,237.83,0,OP-029,13,3,Low,922,71,Recent,4687.13,75,1,Operator performed well
+MCH-004,11-02-2025,Night,100,29,3985,41,9.34,219.59,6,OP-018,7,9,High,730,107,Scheduled,4800.96,81,1,Minor vibration noticed
+MCH-010,25-01-2025,Night,88,61,4273,39,1.41,444.16,56,OP-012,5,5,Medium,991,88,Recent,1119.74,71,0,Excellent machine performance
+MCH-005,08-02-2025,Night,71,40,3079,73,4.78,457.38,94,OP-013,7,6,High,745,63,Scheduled,1624.85,92,0,Excellent machine performance
+MCH-009,18-10-2025,Morning,61,35,1442,40,3.71,271.83,11,OP-041,2,2,Medium,740,21,Recent,3872.96,84,0,Efficient production process
+MCH-003,11-05-2025,Evening,73,31,3209,44,8.77,198.57,4,OP-002,6,8,Medium,107,14,Recent,4347.14,90,0,Minor vibration noticed
+MCH-017,17-08-2025,Morning,96,21,3814,45,1.29,98.06,49,OP-037,14,11,Medium,662,104,Scheduled,2644.21,75,0,Machine requires maintenance
+MCH-003,18-04-2025,Evening,89,60,1253,46,2.51,479.03,41,OP-045,8,9,High,590,55,Recent,4966.81,91,0,Excellent machine performance
+MCH-016,21-06-2025,Evening,87,43,1520,55,7.65,77.1,11,OP-016,1,2,Medium,440,120,Overdue,156.7,71,0,Operator performed well
+MCH-004,12-04-2025,Night,59,54,1976,31,0.99,183.94,17,OP-048,4,6,Medium,571,73,Scheduled,1568,78,0,Excellent machine performance
+MCH-018,20-12-2025,Evening,84,75,4722,79,5.18,184.13,65,OP-024,11,6,High,892,19,Recent,3153.49,81,0,Unexpected downtime occurred
+MCH-017,12-01-2025,Morning,100,49,4551,41,4.7,194.18,73,OP-035,1,8,Medium,786,104,Recent,2399.52,63,0,Efficient production process
+MCH-007,02-10-2025,Morning,98,76,1009,80,3.68,123.93,78,OP-022,14,10,High,794,46,Scheduled,671.35,85,0,Production quality is good
+MCH-005,11-04-2025,Evening,81,49,3773,55,4.25,402.42,93,OP-036,1,12,Medium,803,86,Recent,1902.16,66,0,Quality issues observed
+MCH-012,13-02-2025,Night,56,66,3552,52,5.53,105.12,16,OP-011,10,5,High,348,52,Recent,224.69,89,0,Quality issues observed
+MCH-017,01-11-2025,Night,70,54,3832,47,2.03,335.71,67,OP-046,12,9,Medium,334,52,Scheduled,3249.46,96,0,Excellent machine performance
+MCH-013,17-01-2025,Morning,69,38,4907,61,5.93,105.73,70,OP-029,14,1,Medium,182,0,Overdue,4474.44,96,0,Machine requires maintenance
+MCH-003,26-11-2025,Night,75,69,2583,78,8.15,81.74,61,OP-035,14,9,Medium,192,1,Scheduled,4435.88,90,0,Machine requires maintenance
+MCH-009,26-02-2025,Evening,53,27,3483,67,7.72,459.24,40,OP-048,11,10,High,984,57,Scheduled,3527.77,89,0,Unexpected downtime occurred
+MCH-017,07-11-2025,Evening,95,45,2134,86,1.96,135.56,94,OP-015,8,7,Medium,493,18,Overdue,2382.27,77,1,Excellent machine performance
+MCH-017,30-10-2025,Morning,71,68,1152,76,1.92,419.56,33,OP-031,7,4,Medium,923,61,Recent,2608.95,84,0,Excellent machine performance
+MCH-020,12-01-2025,Evening,64,59,2658,32,3.05,295.08,69,OP-042,12,3,High,367,77,Overdue,770.9,90,0,Quality issues observed
+MCH-016,14-11-2025,Morning,89,26,3964,67,3.93,85.04,44,OP-041,10,10,Low,516,71,Scheduled,1770.98,69,0,Tool wear increasing
+MCH-013,21-03-2025,Evening,70,49,3916,32,4.38,479.95,57,OP-043,13,11,High,731,101,Recent,1019.87,95,0,Excellent machine performance
+MCH-019,04-08-2025,Morning,64,26,4173,59,6.96,161.13,50,OP-016,1,6,High,682,11,Overdue,4123.88,78,0,Production quality is good
+MCH-017,05-12-2025,Night,71,22,3800,90,1.04,436.84,33,OP-010,11,12,High,628,25,Recent,4582.29,97,0,Efficient production process
+MCH-004,21-09-2025,Evening,77,20,2856,30,0.83,125.96,43,OP-049,14,1,High,352,26,Recent,2730.92,100,0,Efficient production process
+MCH-012,29-05-2025,Evening,63,55,2214,59,4.22,434.27,14,OP-032,13,3,Medium,221,28,Scheduled,3666.04,92,0,Production quality is good
+MCH-009,22-03-2025,Morning,76,44,2752,74,7.12,55.95,77,OP-002,2,2,Medium,991,14,Scheduled,695.18,81,0,Tool wear increasing
+MCH-019,03-08-2025,Morning,90,56,3610,61,2.34,280.3,69,OP-024,4,11,High,109,45,Recent,3081.82,76,0,Machine requires maintenance
+MCH-012,17-07-2025,Evening,89,20,4875,57,6.59,396.25,49,OP-023,1,9,Medium,898,116,Recent,3543.68,56,0,Quality issues observed
+MCH-009,19-07-2025,Morning,77,34,2104,50,2.97,470.66,100,OP-002,3,3,Low,415,0,Scheduled,2318.56,67,0,Efficient production process
+MCH-007,25-01-2025,Evening,75,56,3536,87,8.92,459.14,31,OP-038,8,2,High,937,59,Scheduled,1292.04,100,0,Minor vibration noticed
+MCH-014,30-03-2025,Night,98,32,1894,75,9.01,418.83,66,OP-031,8,4,Medium,372,106,Scheduled,4399.14,66,1,Operator performed well
+MCH-020,25-09-2025,Morning,51,59,2111,42,3.32,449.69,2,OP-040,8,2,High,405,91,Overdue,3740.25,85,0,Quality issues observed
+MCH-019,23-05-2025,Evening,74,27,4265,56,2.68,139.65,85,OP-026,6,1,High,904,56,Recent,4509.3,84,0,Tool wear increasing
+MCH-015,28-02-2025,Night,52,24,1103,65,4.41,177.88,85,OP-029,6,6,High,309,2,Recent,4110.17,75,0,Minor vibration noticed
+MCH-016,31-12-2025,Night,57,79,4854,36,2.79,180.04,73,OP-003,5,10,High,829,114,Scheduled,4952.83,74,0,Excellent machine performance
+MCH-005,26-01-2025,Evening,93,28,4167,51,6.89,219.67,50,OP-014,13,8,High,852,17,Scheduled,1041.65,96,0,Production quality is good
+MCH-003,16-02-2025,Morning,82,20,4494,39,8.35,226.99,66,OP-025,9,10,High,985,51,Recent,525.06,85,0,Excellent machine performance
+MCH-012,15-10-2025,Evening,91,55,2914,68,6.89,295.05,75,OP-048,4,10,Medium,563,59,Recent,1751.31,72,0,Unexpected downtime occurred
+MCH-020,23-09-2025,Night,84,54,4269,82,8.33,121.95,92,OP-001,10,2,Medium,811,33,Overdue,732.12,82,1,System running smoothly
+MCH-004,16-01-2025,Evening,55,21,4072,44,4.27,361.06,47,OP-003,15,9,High,827,95,Overdue,2663.34,95,0,Production quality is good
+MCH-016,18-07-2025,Morning,88,59,2006,44,1.99,125.4,16,OP-026,12,3,High,816,92,Scheduled,3201.84,94,0,Minor vibration noticed
+MCH-007,09-10-2025,Night,72,42,1406,33,7.51,189.64,6,OP-018,12,8,Medium,515,88,Recent,2933.61,100,0,Operator performed well
+MCH-013,27-03-2025,Evening,74,28,2401,61,3.92,276.51,12,OP-009,12,12,Low,315,59,Overdue,1370.28,86,0,System running smoothly
+MCH-010,07-09-2025,Morning,99,53,1166,52,6.88,408.4,65,OP-038,7,8,Medium,179,25,Overdue,4553.24,75,1,Unexpected downtime occurred
+MCH-007,27-09-2025,Night,92,65,1508,84,3.07,382.76,3,OP-023,1,3,Low,878,102,Scheduled,203.74,75,0,Machine requires maintenance
+MCH-014,01-12-2025,Morning,68,33,2661,35,1.27,340.49,9,OP-021,15,3,High,579,71,Overdue,1805.27,100,0,Unexpected downtime occurred
+MCH-005,27-04-2025,Night,54,23,3360,53,9.93,120.1,87,OP-001,9,12,High,990,18,Overdue,3623.06,76,1,System running smoothly
+MCH-003,07-01-2025,Evening,100,49,4664,49,1.98,296.17,16,OP-021,7,6,Low,646,117,Overdue,3857.95,68,1,Efficient production process
+MCH-011,17-05-2025,Morning,60,50,4489,87,9.89,89.35,51,OP-027,10,1,Medium,900,110,Overdue,2138.98,82,1,Quality issues observed
+MCH-011,25-06-2025,Night,61,57,1762,66,9.78,219.81,5,OP-042,12,4,Low,117,105,Scheduled,182.86,82,0,Tool wear increasing
+MCH-018,24-11-2025,Morning,59,30,1680,49,8.04,236.08,82,OP-006,9,1,High,264,21,Scheduled,3128.41,90,1,Excellent machine performance
+MCH-015,11-11-2025,Morning,57,54,3524,41,6.76,67.92,68,OP-044,7,3,Medium,624,92,Scheduled,409.16,80,0,Machine requires maintenance
+MCH-012,03-08-2025,Evening,73,27,3120,62,5.99,173.29,95,OP-036,2,9,Medium,301,32,Scheduled,628.49,70,0,Tool wear increasing
+MCH-009,23-03-2025,Morning,77,22,2164,57,8.73,480.04,73,OP-028,15,5,Medium,840,37,Scheduled,3286.23,80,0,Unexpected downtime occurred
+MCH-010,11-08-2025,Night,90,33,1581,37,3.25,479.13,8,OP-045,6,12,Low,445,108,Overdue,1631.19,71,0,Operator performed well
+MCH-012,13-04-2025,Night,85,79,1261,30,4.94,208.55,90,OP-017,10,5,Medium,465,109,Scheduled,1805.35,65,0,Excellent machine performance
+MCH-017,30-09-2025,Night,86,32,2363,66,6.38,69.4,76,OP-040,12,11,Low,547,34,Scheduled,2485.35,74,0,Machine requires maintenance
+MCH-006,14-01-2025,Night,70,64,2331,51,4.41,130.59,82,OP-003,11,4,Medium,612,106,Scheduled,4895.03,79,0,Tool wear increasing
+MCH-007,08-06-2025,Evening,57,51,3292,35,4.56,226.5,20,OP-012,4,3,Low,418,66,Scheduled,4830.67,78,0,Excellent machine performance
+MCH-014,01-06-2025,Morning,58,53,2538,90,3.64,476.5,23,OP-039,3,5,Medium,316,82,Scheduled,2139.68,80,0,Excellent machine performance
+MCH-013,18-04-2025,Evening,96,64,4408,50,5.86,113.54,3,OP-012,2,11,High,133,9,Recent,1400.95,81,0,Machine requires maintenance
+MCH-008,07-07-2025,Morning,64,80,4646,61,8.58,393.58,23,OP-002,6,4,High,970,90,Scheduled,1582.7,79,0,Minor vibration noticed
+MCH-010,28-10-2025,Morning,97,38,1560,64,2.41,98.91,58,OP-046,8,8,High,365,14,Recent,1417.03,85,0,Quality issues observed
+MCH-009,08-04-2025,Morning,95,78,2099,44,9.38,491.57,98,OP-022,6,4,High,739,10,Recent,2708,70,1,Minor vibration noticed
+MCH-018,11-05-2025,Evening,89,57,2903,34,7.05,221.73,2,OP-023,9,11,Low,823,110,Scheduled,3073.61,75,0,Excellent machine performance
+MCH-002,20-10-2025,Morning,67,35,1174,89,8.32,398.86,67,OP-030,14,12,Low,874,89,Recent,2495.02,83,0,System running smoothly
+MCH-005,20-06-2025,Evening,91,21,3156,85,5.78,204.17,100,OP-005,5,8,Medium,923,23,Recent,2099.17,59,1,Production quality is good
+MCH-005,02-07-2025,Night,69,59,3230,75,7.91,332.45,39,OP-009,2,6,High,179,76,Recent,1135.3,83,0,System running smoothly
+MCH-006,30-12-2025,Night,55,36,1191,79,0.65,136.41,47,OP-021,8,12,High,776,95,Recent,2464.28,87,0,Machine requires maintenance
+MCH-019,08-02-2025,Morning,61,74,1064,77,8.27,115.71,53,OP-011,9,11,Low,512,100,Scheduled,1771.4,65,0,Excellent machine performance
+MCH-008,15-01-2025,Evening,51,53,4920,35,0.88,472.13,34,OP-005,14,5,Medium,351,3,Scheduled,2753.82,90,0,Excellent machine performance
+MCH-016,04-01-2025,Night,56,61,4010,54,8.95,462.94,94,OP-035,10,4,Medium,111,12,Overdue,3408.43,77,1,Operator performed well
+MCH-013,15-12-2025,Evening,65,79,2497,85,9.92,449.36,55,OP-027,4,4,High,500,72,Recent,3203.23,81,0,Quality issues observed
+MCH-001,29-07-2025,Evening,52,35,4854,75,3.29,331.45,88,OP-049,6,12,Medium,915,56,Recent,2366.2,71,0,Operator performed well
+MCH-020,10-06-2025,Morning,94,57,4171,88,2.5,413.72,39,OP-002,15,4,Low,823,112,Recent,2824.66,67,0,Machine requires maintenance
+MCH-017,16-01-2025,Night,52,79,2567,85,7.77,81.07,76,OP-024,11,11,Medium,381,97,Scheduled,1495.8,67,0,Efficient production process
+MCH-007,18-04-2025,Morning,76,21,3911,69,2.9,200.66,67,OP-031,10,9,Medium,211,119,Scheduled,218.78,78,0,Minor vibration noticed
+MCH-013,07-11-2025,Morning,99,21,2151,58,8.72,191.17,45,OP-033,8,4,High,822,36,Overdue,3162.6,83,1,Operator performed well
+MCH-004,15-08-2025,Night,92,45,4523,36,1.48,336.04,77,OP-039,9,12,Low,477,47,Scheduled,1337.59,73,0,Machine requires maintenance
+MCH-004,19-06-2025,Night,89,32,2937,69,1.7,210.18,12,OP-030,12,9,High,850,70,Scheduled,3377.87,100,0,Minor vibration noticed
+MCH-006,03-02-2025,Evening,87,75,1368,42,9.8,116.83,26,OP-046,5,10,Medium,367,0,Scheduled,3760.34,77,0,Machine requires maintenance
+MCH-019,08-09-2025,Night,82,66,1850,67,6.9,318.41,5,OP-037,12,6,High,397,59,Overdue,4588.05,99,0,Efficient production process
+MCH-012,04-09-2025,Evening,77,50,1042,47,8.55,416.47,16,OP-028,6,10,High,416,11,Recent,4794.8,94,0,Quality issues observed
+MCH-007,26-09-2025,Evening,50,79,2907,31,3.58,221.96,35,OP-031,11,7,Low,669,20,Recent,151.58,62,0,Quality issues observed
+MCH-010,21-05-2025,Evening,57,53,4490,37,6.93,109.52,98,OP-011,4,12,Low,608,10,Scheduled,4952.83,58,0,Machine requires maintenance
+MCH-019,01-10-2025,Night,86,58,3535,40,6.15,138.51,80,OP-023,5,10,High,645,43,Scheduled,3446.79,77,0,Operator performed well
+MCH-007,06-04-2025,Morning,81,22,1077,62,6.23,156.87,1,OP-002,7,3,Low,874,114,Overdue,3253.27,68,0,Quality issues observed
+MCH-003,15-08-2025,Evening,97,27,3873,83,6.98,184.95,76,OP-040,9,8,High,464,57,Scheduled,174.54,77,0,Production quality is good
+MCH-013,08-02-2025,Morning,92,42,2824,90,5.97,339.26,51,OP-041,10,3,High,646,107,Recent,4320.04,85,0,Operator performed well
+MCH-013,29-10-2025,Morning,86,33,2293,67,4.58,320.43,65,OP-027,11,1,High,370,43,Overdue,812.91,93,0,Tool wear increasing
+MCH-018,29-01-2025,Night,53,75,1673,77,3.12,363.24,51,OP-035,13,10,Medium,573,77,Overdue,4202.92,74,0,Unexpected downtime occurred
+MCH-020,14-11-2025,Morning,79,74,1700,56,7.8,213.13,91,OP-002,6,12,Medium,838,97,Recent,176.26,67,0,Machine requires maintenance
+MCH-008,02-09-2025,Morning,55,46,1758,49,2.65,420.8,42,OP-039,14,5,Medium,636,33,Overdue,3265.22,91,0,Machine requires maintenance
+MCH-009,24-08-2025,Night,95,73,2923,41,7.08,141.84,89,OP-037,6,2,Low,333,24,Recent,2230.53,52,1,Machine requires maintenance
+MCH-007,04-07-2025,Evening,68,48,3775,72,2.72,261.07,21,OP-021,8,10,High,158,3,Recent,1083.76,100,0,Efficient production process
+MCH-001,29-09-2025,Morning,81,58,4386,90,6.44,410.42,54,OP-005,11,6,High,350,63,Overdue,627.05,83,0,Machine requires maintenance
+MCH-003,24-08-2025,Night,58,72,3972,60,7.6,131.07,66,OP-045,4,10,Medium,946,115,Scheduled,2256.63,69,0,Quality issues observed
+MCH-013,27-08-2025,Morning,61,58,4922,56,2.58,99.44,98,OP-021,3,9,High,185,118,Recent,704.2,79,0,Quality issues observed
+MCH-017,23-09-2025,Morning,60,20,1901,61,1.07,447.66,59,OP-029,14,1,Low,862,89,Recent,2483.59,73,0,Unexpected downtime occurred
+MCH-001,25-12-2025,Evening,95,36,3936,90,1.74,204.32,57,OP-020,7,4,Medium,489,15,Scheduled,3163.56,77,0,Unexpected downtime occurred
+MCH-006,06-12-2025,Morning,65,60,1992,39,6.26,357.74,11,OP-038,5,1,High,279,9,Recent,4154.18,94,0,System running smoothly
+MCH-006,06-03-2025,Night,50,49,2191,32,8.57,61.41,87,OP-020,2,1,High,818,108,Scheduled,3425.38,69,1,Operator performed well
+MCH-012,26-06-2025,Morning,94,72,3386,74,0.93,360.52,68,OP-050,2,8,Medium,955,65,Scheduled,419.48,64,0,Quality issues observed
+MCH-013,03-01-2025,Evening,70,32,3240,56,7.47,192.25,83,OP-025,11,11,High,248,34,Recent,1606.42,94,0,Quality issues observed
+MCH-013,22-05-2025,Evening,79,40,2476,64,3.74,75.08,38,OP-002,6,2,Medium,682,82,Scheduled,1511.1,71,0,Efficient production process
+MCH-015,07-06-2025,Night,62,38,3330,60,5.05,324.42,12,OP-032,8,1,Medium,220,5,Overdue,4583.66,88,0,Quality issues observed
+MCH-016,20-11-2025,Evening,83,72,4407,44,9.32,158.36,40,OP-026,1,11,Medium,864,18,Scheduled,4352.13,63,0,Quality issues observed
+MCH-011,26-05-2025,Morning,53,38,1389,45,3.65,224.06,56,OP-006,15,8,High,704,58,Recent,1913.72,100,0,System running smoothly
+MCH-005,20-10-2025,Evening,77,76,1999,90,4.92,86.26,52,OP-041,11,4,Low,355,52,Recent,448.66,72,0,Production quality is good
+MCH-004,02-06-2025,Night,87,44,1524,42,0.63,116.22,11,OP-003,6,3,Medium,865,115,Scheduled,4481.13,84,0,System running smoothly
+MCH-003,12-07-2025,Evening,80,41,4311,78,1.28,184.09,12,OP-033,12,12,Medium,963,114,Overdue,4452.13,90,0,Production quality is good
+MCH-019,14-03-2025,Evening,76,50,2855,64,2.96,90.39,73,OP-001,2,4,High,899,7,Recent,4288.26,90,0,System running smoothly
+MCH-020,01-11-2025,Evening,54,36,2506,81,0.76,459.87,96,OP-005,2,11,Medium,408,77,Recent,4240.9,68,0,Quality issues observed
+MCH-018,10-12-2025,Night,74,74,1658,40,6.5,52.72,56,OP-013,7,5,Medium,158,9,Scheduled,2453.24,78,0,System running smoothly
+MCH-015,20-05-2025,Evening,52,42,3763,88,4.55,267.74,39,OP-019,10,1,Low,168,66,Scheduled,969.42,84,0,Quality issues observed
+MCH-009,06-07-2025,Evening,82,51,4663,50,5.71,105.46,79,OP-012,1,11,Medium,545,37,Recent,2439.69,72,0,Quality issues observed
+MCH-017,20-10-2025,Morning,53,29,1890,80,2.16,188.46,44,OP-048,6,1,High,487,28,Overdue,2523.53,80,0,Unexpected downtime occurred
+MCH-014,02-03-2025,Night,74,29,4626,83,3.31,466.73,34,OP-025,14,3,Medium,185,14,Recent,2500.67,95,0,Excellent machine performance
+MCH-015,17-07-2025,Evening,69,55,2481,40,6.81,122.76,2,OP-035,7,6,High,885,86,Scheduled,2739.99,100,0,Production quality is good
+MCH-001,22-10-2025,Night,83,27,4160,59,9.67,484.62,4,OP-012,14,1,Low,326,22,Scheduled,1362.52,86,0,Tool wear increasing
+MCH-003,15-11-2025,Evening,75,73,4731,89,0.98,142.61,89,OP-030,8,11,High,692,81,Scheduled,1894.58,78,0,Operator performed well
+MCH-016,29-10-2025,Evening,54,71,4166,77,8.96,383.7,10,OP-005,7,12,Medium,725,45,Recent,2227.51,88,0,Operator performed well
+MCH-011,10-12-2025,Evening,84,39,1451,82,5.98,296,70,OP-034,6,2,Low,283,82,Scheduled,742.49,62,0,System running smoothly
+MCH-012,11-01-2025,Morning,77,51,3475,64,5.86,448.02,55,OP-022,9,12,Medium,891,27,Recent,2331.28,76,0,Excellent machine performance
+MCH-010,03-03-2025,Morning,78,69,4222,51,5.25,299.3,9,OP-039,13,7,High,421,25,Recent,4071.3,100,0,Efficient production process
+MCH-016,29-11-2025,Morning,58,33,2537,67,1.16,290.55,33,OP-013,3,1,High,417,9,Scheduled,4157.49,83,0,Tool wear increasing
+MCH-008,14-08-2025,Night,87,69,4447,60,1.35,137.96,66,OP-047,11,7,Medium,665,46,Scheduled,2116.66,76,0,Operator performed well
+MCH-006,02-06-2025,Night,99,47,4093,43,6.21,124.8,71,OP-003,6,4,High,498,3,Recent,2642.16,81,0,Minor vibration noticed
+MCH-012,18-07-2025,Morning,55,65,1882,53,3.74,462.42,30,OP-020,4,10,Low,808,54,Recent,264.89,73,0,Machine requires maintenance
+MCH-008,21-02-2025,Night,68,71,1312,79,9.21,197.53,74,OP-031,2,6,Low,998,65,Overdue,3404.72,67,1,Minor vibration noticed
+MCH-004,17-09-2025,Evening,93,72,1839,78,4.36,217.44,70,OP-005,1,8,Medium,392,66,Overdue,2082.57,55,1,Efficient production process
+MCH-008,28-02-2025,Evening,60,43,3566,61,1.86,391.92,65,OP-024,12,9,Medium,392,6,Recent,2282.84,95,0,Tool wear increasing
+MCH-018,13-03-2025,Evening,51,34,4277,65,7.29,202.47,69,OP-040,12,6,High,584,54,Scheduled,4381,94,0,Operator performed well
+MCH-005,28-05-2025,Morning,96,41,1374,61,3.29,478.43,40,OP-033,14,12,Medium,998,79,Scheduled,2362.99,85,0,System running smoothly
+MCH-009,15-12-2025,Night,93,49,1450,84,5.49,382.07,62,OP-008,1,11,Low,546,30,Scheduled,203.84,66,0,Machine requires maintenance
+MCH-004,04-03-2025,Morning,93,23,4697,44,7.13,318.84,31,OP-024,11,9,Medium,902,73,Overdue,1214.71,83,1,Production quality is good
+MCH-017,06-11-2025,Night,58,32,4855,72,9.05,446.4,19,OP-050,10,4,Low,791,18,Recent,2430.54,81,0,Operator performed well
+MCH-009,31-08-2025,Evening,70,78,4062,87,8.03,72.32,56,OP-020,3,6,Low,991,27,Scheduled,2179.54,65,0,Operator performed well
+MCH-001,26-11-2025,Morning,73,42,1594,64,6.93,165.68,97,OP-016,4,8,Medium,511,80,Scheduled,4315.81,77,0,Efficient production process
+MCH-020,17-04-2025,Night,83,27,4250,32,6.96,259.27,49,OP-050,2,9,Medium,607,27,Scheduled,2756.47,67,0,Operator performed well
+MCH-013,14-08-2025,Night,71,37,2233,45,9.49,152.14,79,OP-012,13,3,Medium,833,18,Scheduled,3479.22,89,0,Tool wear increasing
+MCH-016,09-11-2025,Evening,52,31,1499,34,3.31,384.76,24,OP-013,12,2,Medium,885,100,Overdue,2399.68,80,0,Excellent machine performance
+MCH-013,06-08-2025,Morning,61,74,1463,50,0.51,463.64,11,OP-045,11,6,Low,989,86,Recent,2254.31,83,0,Tool wear increasing
+MCH-014,29-08-2025,Morning,77,50,4911,90,3.08,240.7,70,OP-042,11,4,Low,343,19,Recent,2286.8,78,0,Production quality is good
+MCH-003,16-09-2025,Morning,79,33,4195,39,2.57,203.96,38,OP-039,14,1,Medium,519,12,Recent,2113.52,94,0,Excellent machine performance
+MCH-006,19-09-2025,Evening,75,53,1112,48,6.79,482.7,16,OP-025,11,8,Low,253,76,Overdue,2739.06,84,0,Operator performed well
+MCH-018,05-01-2025,Morning,97,37,2035,54,6.52,250.18,44,OP-046,1,9,Medium,915,42,Scheduled,1327.17,68,0,Operator performed well
+MCH-019,18-09-2025,Evening,70,75,4197,33,6.14,270.07,10,OP-032,4,9,Low,523,10,Scheduled,4466.17,77,0,Machine requires maintenance
+MCH-005,23-02-2025,Evening,77,53,4636,90,0.65,208.24,69,OP-024,15,2,Medium,372,47,Recent,1732.12,87,0,Operator performed well
+MCH-015,16-02-2025,Evening,75,30,3378,58,7.42,459.3,22,OP-048,7,9,Low,746,14,Overdue,822.87,79,0,Quality issues observed
+MCH-002,03-08-2025,Night,82,60,2924,48,3.57,306.03,90,OP-047,10,7,Low,924,16,Overdue,573.1,70,1,Production quality is good
+MCH-010,26-06-2025,Morning,70,31,4354,72,6.82,392.98,69,OP-044,11,5,Medium,619,53,Scheduled,165.77,84,0,Unexpected downtime occurred
+MCH-018,09-01-2025,Morning,84,68,1139,31,5.79,415.31,37,OP-009,6,7,High,227,49,Recent,2171.99,86,0,System running smoothly
+MCH-013,09-04-2025,Evening,83,34,2424,39,3.76,203.83,1,OP-040,6,9,Low,472,27,Recent,1019.29,77,0,Machine requires maintenance
+MCH-005,20-01-2025,Evening,90,76,3949,90,1.78,245.16,85,OP-050,11,8,Medium,667,82,Scheduled,206.07,75,0,Minor vibration noticed
+MCH-001,29-08-2025,Morning,100,50,4168,72,1.4,431.81,83,OP-023,9,6,High,737,3,Scheduled,2648.1,85,1,Excellent machine performance
+MCH-001,02-03-2025,Evening,96,68,1516,54,8.4,213.46,88,OP-050,14,4,Medium,258,21,Recent,3431.89,70,1,Unexpected downtime occurred
+MCH-018,27-06-2025,Morning,67,77,3616,49,9.22,407.27,78,OP-013,15,1,High,670,85,Scheduled,520.18,91,0,System running smoothly
+MCH-015,04-12-2025,Night,60,48,2947,77,6.67,473.45,92,OP-032,2,6,Low,669,118,Recent,2358.51,57,0,Operator performed well
+MCH-017,03-03-2025,Evening,72,45,3893,48,1.48,330.44,71,OP-050,4,3,High,751,100,Scheduled,3743.78,87,0,Tool wear increasing
+MCH-011,25-05-2025,Morning,97,37,4140,52,4.32,383.73,36,OP-015,5,6,Medium,275,38,Scheduled,4930.45,73,0,Quality issues observed
+MCH-017,04-08-2025,Evening,71,51,3165,53,7.42,412.29,48,OP-036,1,6,Medium,719,33,Recent,3369.23,71,0,Excellent machine performance
+MCH-013,03-01-2025,Morning,66,41,1887,40,7.91,430.27,51,OP-049,8,4,High,310,96,Scheduled,1299.71,92,0,Excellent machine performance
+MCH-001,09-06-2025,Morning,54,57,4130,75,1.62,227.77,32,OP-005,8,2,Medium,546,43,Recent,3611.11,77,0,Excellent machine performance
+MCH-002,15-08-2025,Evening,93,36,4104,63,0.5,73.07,21,OP-022,6,9,Medium,685,41,Recent,3029.85,82,0,Production quality is good
+MCH-009,26-09-2025,Night,60,42,2341,84,7.27,230.84,4,OP-016,12,2,High,266,39,Overdue,1137.82,100,0,Excellent machine performance
+MCH-003,30-04-2025,Morning,79,43,1049,57,3.89,353.19,17,OP-041,5,3,Medium,559,96,Recent,4270.44,82,0,Machine requires maintenance
+MCH-001,30-03-2025,Morning,64,69,4951,34,2.92,252.66,37,OP-010,8,10,Low,456,11,Recent,2194.28,83,0,System running smoothly
+MCH-016,25-11-2025,Morning,76,27,4560,88,0.62,387.03,36,OP-024,3,1,Medium,403,1,Recent,4813.69,75,0,Tool wear increasing
+MCH-006,09-03-2025,Night,84,60,1018,34,5.63,210.64,93,OP-018,3,7,Low,332,27,Recent,3642.21,58,0,Machine requires maintenance
+MCH-017,23-12-2025,Night,82,25,1725,80,8.59,335.63,94,OP-049,2,1,High,426,73,Recent,3258.36,67,1,Machine requires maintenance
+MCH-005,08-04-2025,Evening,69,24,3244,50,9.6,133.89,63,OP-018,5,11,High,983,85,Recent,3668.93,92,0,Quality issues observed
+MCH-005,24-09-2025,Night,65,63,4962,41,5.87,387.22,9,OP-007,3,9,Medium,281,80,Scheduled,2442.68,86,0,Tool wear increasing
+MCH-006,15-04-2025,Evening,83,76,2473,79,5.39,295.56,78,OP-004,3,11,Medium,733,89,Recent,2575.61,57,0,Quality issues observed
+MCH-003,19-11-2025,Evening,51,48,3606,33,1.31,141.83,41,OP-026,15,11,Low,433,66,Scheduled,4270.92,79,0,Excellent machine performance
+MCH-005,03-05-2025,Night,84,47,4750,83,5.71,181.36,47,OP-005,6,1,Low,814,70,Recent,3436.55,69,0,Excellent machine performance
+MCH-005,29-01-2025,Evening,89,30,1451,78,4.11,386.87,43,OP-016,8,5,High,128,107,Recent,4496.49,81,0,Machine requires maintenance
+MCH-010,17-05-2025,Night,77,76,3336,71,6.27,267.17,81,OP-035,2,7,Low,813,71,Recent,4465.05,52,0,Machine requires maintenance
+MCH-010,14-07-2025,Evening,96,20,2164,49,4.19,147.21,86,OP-026,4,3,Medium,192,83,Overdue,4884.8,57,1,Excellent machine performance
+MCH-019,14-08-2025,Night,88,62,2107,67,2.78,485.27,96,OP-018,11,9,High,940,75,Scheduled,3531.05,85,0,Efficient production process
+MCH-017,28-11-2025,Night,55,38,4765,54,1.4,371.81,15,OP-029,7,8,High,967,98,Scheduled,2561.28,99,0,System running smoothly
+MCH-014,19-06-2025,Evening,58,28,3438,43,3.49,480.71,53,OP-023,1,3,Medium,787,80,Recent,914.93,63,0,Production quality is good
+MCH-009,09-01-2025,Morning,69,46,4662,40,1.42,242.2,34,OP-014,1,5,Medium,429,91,Overdue,3556.36,77,0,Unexpected downtime occurred
+MCH-014,09-02-2025,Evening,50,53,1214,61,2.18,263.8,97,OP-015,12,7,Medium,822,104,Recent,1528.73,75,0,Operator performed well
+MCH-001,25-01-2025,Night,57,63,2549,40,9.88,454.08,27,OP-049,13,12,High,283,9,Recent,1486.44,92,0,Minor vibration noticed
+MCH-019,18-09-2025,Morning,72,23,3262,90,4.72,286.27,1,OP-033,10,4,Medium,194,85,Scheduled,1267.61,91,0,Tool wear increasing
+MCH-013,14-08-2025,Evening,52,55,4474,47,5.55,368.28,93,OP-025,7,5,Medium,884,101,Recent,4388.1,71,0,Quality issues observed
+MCH-013,04-05-2025,Evening,53,37,1127,56,8.8,163.48,12,OP-021,14,3,Low,748,56,Overdue,4353.03,88,1,Tool wear increasing
+MCH-004,07-02-2025,Evening,74,34,2845,84,9.96,251.03,40,OP-017,7,9,Low,848,96,Recent,3191.76,77,0,Excellent machine performance
+MCH-001,24-11-2025,Morning,96,70,4548,83,6.04,105.55,79,OP-023,1,10,Medium,452,85,Overdue,2417.61,55,1,Unexpected downtime occurred
+MCH-017,08-09-2025,Night,87,32,1759,47,8.22,142.69,58,OP-043,1,9,High,364,107,Scheduled,3393.36,74,0,Minor vibration noticed
+MCH-008,25-06-2025,Evening,64,38,3451,85,3.61,50.42,68,OP-017,4,7,High,746,36,Scheduled,3075.42,82,0,Machine requires maintenance
+MCH-002,31-03-2025,Evening,70,68,4100,52,3.4,67.67,91,OP-014,5,10,High,755,76,Recent,2137.1,82,0,Machine requires maintenance
+MCH-008,06-02-2025,Evening,84,25,2815,40,4.33,489.78,52,OP-029,5,2,Medium,118,90,Recent,1960.19,79,0,Quality issues observed
+MCH-007,12-11-2025,Evening,95,67,3385,50,6.89,159.06,44,OP-020,4,7,High,842,63,Overdue,1975.69,78,1,System running smoothly
+MCH-002,25-06-2025,Evening,63,75,3878,73,6.98,348.49,19,OP-030,8,7,High,745,78,Recent,2986.75,86,0,Operator performed well
+MCH-003,11-10-2025,Night,85,31,3761,34,3.49,427.59,23,OP-019,7,11,Medium,725,85,Scheduled,3273.58,84,0,System running smoothly
+MCH-018,22-03-2025,Night,61,70,1360,52,1.77,297.8,60,OP-039,9,5,Medium,598,93,Overdue,2313.53,86,0,Unexpected downtime occurred
+MCH-012,24-04-2025,Evening,66,56,1568,70,6.51,118.92,90,OP-013,7,9,Medium,238,106,Recent,4846.59,76,0,System running smoothly
+MCH-001,09-02-2025,Morning,88,36,2415,88,1.72,377.65,93,OP-018,15,12,High,736,39,Scheduled,510.84,92,0,Quality issues observed
+MCH-012,28-10-2025,Night,58,77,3265,54,6,320.11,57,OP-023,10,11,Medium,815,100,Scheduled,1800.53,77,0,Minor vibration noticed
+MCH-005,12-08-2025,Morning,84,42,2597,70,7.09,379.06,26,OP-046,1,3,High,672,97,Recent,2153.47,78,0,Minor vibration noticed
+MCH-017,14-11-2025,Night,62,45,2692,83,7.16,396.39,25,OP-033,13,4,Medium,861,107,Recent,182.91,92,0,Minor vibration noticed
+MCH-016,15-12-2025,Evening,64,48,1201,39,7.66,488.93,6,OP-039,14,1,High,909,59,Scheduled,1888.29,100,0,Machine requires maintenance
+MCH-015,25-04-2025,Night,67,52,3064,51,8.79,308.1,41,OP-040,7,6,Medium,624,97,Recent,1441.18,87,0,Efficient production process
+MCH-015,05-07-2025,Evening,100,79,3369,48,5.25,203.74,46,OP-018,1,4,High,354,47,Scheduled,2579.58,71,0,Unexpected downtime occurred
+MCH-005,19-11-2025,Night,82,46,1517,30,7.44,341.81,52,OP-009,7,1,Medium,184,116,Recent,1748.41,79,0,Operator performed well
+MCH-014,25-02-2025,Evening,55,44,4641,36,6.38,80.8,58,OP-033,10,2,High,557,98,Overdue,3658.29,88,0,Unexpected downtime occurred
+MCH-002,09-02-2025,Evening,76,75,2348,33,2.27,453.83,37,OP-032,8,3,Medium,631,105,Recent,2598.67,71,0,Unexpected downtime occurred
+MCH-011,20-12-2025,Evening,72,74,2435,30,0.74,103.72,68,OP-017,11,9,Medium,661,18,Scheduled,735.83,83,0,System running smoothly
+MCH-019,09-02-2025,Evening,76,29,2341,44,3.2,197.53,86,OP-019,9,8,Medium,775,71,Scheduled,3775.3,73,0,Production quality is good
+MCH-007,13-12-2025,Morning,83,66,1680,69,4.71,417.09,91,OP-027,12,7,Medium,191,102,Recent,586.22,70,0,Unexpected downtime occurred
+MCH-006,25-08-2025,Evening,95,42,2988,41,6.36,318.79,97,OP-006,3,11,Medium,699,32,Recent,4211.34,70,1,Quality issues observed
+MCH-002,16-10-2025,Morning,87,40,4153,51,8.57,227.14,52,OP-035,15,12,Medium,168,43,Scheduled,4663.97,93,0,Production quality is good
+MCH-006,19-09-2025,Morning,63,40,4545,51,2.36,263.05,14,OP-037,4,4,High,136,91,Overdue,1679.98,90,0,Efficient production process
+MCH-018,04-08-2025,Evening,85,62,2491,79,1.69,434.55,95,OP-034,4,1,Medium,864,36,Recent,4638.1,61,0,Quality issues observed
+MCH-002,27-05-2025,Morning,57,32,1424,76,9.65,203,25,OP-020,12,8,Medium,863,111,Scheduled,3985.74,83,0,Unexpected downtime occurred
+MCH-018,02-12-2025,Night,84,56,2968,46,1.53,441.34,47,OP-025,9,4,Medium,239,88,Recent,4619.93,84,0,Tool wear increasing
+MCH-015,17-06-2025,Evening,68,52,4802,58,5.05,89.66,94,OP-004,13,3,Medium,966,35,Recent,3364.72,89,0,Machine requires maintenance
+MCH-019,02-04-2025,Morning,79,43,2712,75,6.06,399.56,18,OP-010,7,9,High,992,80,Scheduled,1254.66,94,0,System running smoothly
+MCH-002,19-12-2025,Evening,63,63,4275,43,5.64,431.4,8,OP-010,3,10,Medium,779,87,Overdue,4483.16,80,0,Excellent machine performance
+MCH-020,28-02-2025,Evening,69,30,4654,79,1.32,131.82,63,OP-024,10,4,High,665,20,Recent,1002.9,86,0,Operator performed well
+MCH-006,28-02-2025,Evening,98,36,4066,49,1.04,243.66,92,OP-021,5,4,Medium,997,1,Overdue,1144,60,1,Operator performed well
+MCH-001,31-10-2025,Morning,74,23,3434,79,1.5,124.47,53,OP-011,7,9,Low,277,30,Recent,1428.21,81,0,Quality issues observed
+MCH-015,18-06-2025,Night,89,66,1777,77,6.06,367.97,50,OP-027,8,12,High,908,107,Scheduled,1590.81,83,0,Operator performed well
+MCH-010,26-09-2025,Night,73,44,3145,62,5.67,290.91,38,OP-016,1,11,Medium,912,96,Scheduled,2620.95,79,0,Production quality is good
+MCH-019,29-12-2025,Morning,63,49,4416,84,2.72,335.9,3,OP-026,12,12,Low,970,29,Scheduled,3595.94,89,0,Minor vibration noticed
+MCH-017,14-02-2025,Evening,75,28,2826,88,6.56,138.42,2,OP-030,2,2,Medium,717,75,Scheduled,4638.42,74,0,Tool wear increasing
+MCH-005,11-12-2025,Morning,87,40,1207,72,8.29,145.29,63,OP-049,7,12,High,236,43,Recent,533.34,90,0,Excellent machine performance
+MCH-004,30-06-2025,Morning,72,39,2537,44,0.9,68.67,28,OP-016,11,5,Medium,289,11,Scheduled,4776.41,91,0,Operator performed well
+MCH-010,19-06-2025,Morning,71,38,2659,41,5.23,194.93,10,OP-007,15,4,Medium,739,50,Scheduled,4614.48,100,0,Operator performed well
+MCH-017,22-12-2025,Evening,97,38,4863,69,7.05,301.89,96,OP-016,13,9,Medium,441,120,Recent,364.6,73,1,Quality issues observed
+MCH-010,10-07-2025,Morning,68,31,3633,83,2.9,436.07,57,OP-035,14,12,Medium,658,48,Overdue,1865.57,91,0,Unexpected downtime occurred
+MCH-017,04-06-2025,Evening,95,56,3213,49,3.42,350.12,74,OP-016,13,5,High,104,115,Recent,4084.4,78,0,Machine requires maintenance
+MCH-020,07-07-2025,Morning,100,61,1021,59,6.33,245.93,26,OP-040,15,9,Medium,356,23,Scheduled,3096.73,81,0,System running smoothly
+MCH-005,07-01-2025,Night,52,36,1153,67,9.03,478.9,96,OP-012,2,11,Medium,911,23,Recent,3917.56,69,1,System running smoothly
+MCH-002,13-05-2025,Morning,91,56,2962,32,8.19,373.66,20,OP-035,7,9,High,761,59,Recent,3623.26,89,1,System running smoothly
+MCH-006,23-08-2025,Morning,68,73,4510,57,6.04,468.57,38,OP-049,15,2,Medium,905,10,Recent,2534.17,93,0,System running smoothly
+MCH-002,14-02-2025,Night,58,67,4366,85,7.44,287.41,94,OP-021,9,9,Medium,342,12,Scheduled,301.97,76,0,Efficient production process
+MCH-013,10-11-2025,Evening,77,58,1218,55,3.97,166.51,45,OP-050,11,3,Medium,886,90,Scheduled,2962.91,78,0,Excellent machine performance
+MCH-011,06-09-2025,Evening,69,47,1668,59,6.59,73.77,65,OP-043,2,4,Medium,819,71,Recent,337.98,82,0,Unexpected downtime occurred
+MCH-011,31-01-2025,Morning,94,60,2518,42,4.93,376.74,90,OP-036,7,1,Medium,514,73,Recent,3058.26,66,1,Machine requires maintenance
+MCH-016,23-01-2025,Night,56,54,3277,42,2.3,104.59,35,OP-048,4,1,Medium,726,71,Recent,4022.01,82,0,Machine requires maintenance
+MCH-011,09-06-2025,Evening,63,66,3067,31,7.17,186.25,74,OP-017,11,1,Medium,806,63,Scheduled,2966.46,72,0,Quality issues observed
+MCH-019,29-12-2025,Morning,58,67,3600,66,5.79,289.61,81,OP-032,13,9,Medium,442,19,Scheduled,4985.41,83,0,Tool wear increasing
+MCH-015,07-06-2025,Night,68,37,1949,78,3.91,303.99,64,OP-041,2,11,Medium,781,71,Recent,2333.75,78,0,Operator performed well
+MCH-016,08-02-2025,Evening,96,33,3195,67,9.16,320.26,62,OP-006,13,8,Low,478,72,Recent,3769.25,65,1,Operator performed well
+MCH-011,23-03-2025,Evening,63,54,4179,31,0.7,124.81,98,OP-024,7,5,Medium,693,70,Scheduled,3369.35,72,0,Unexpected downtime occurred
+MCH-016,22-12-2025,Night,87,63,1402,65,3.5,220.88,34,OP-027,13,5,High,765,77,Recent,4958.02,88,0,Efficient production process
+MCH-008,15-09-2025,Night,85,60,1595,83,1.04,327.74,30,OP-020,5,9,Medium,752,27,Recent,3594.77,83,0,Production quality is good
+MCH-004,25-07-2025,Night,89,79,4554,55,7.78,486.42,27,OP-025,1,3,High,925,1,Recent,903.75,79,0,Minor vibration noticed
+MCH-008,18-03-2025,Night,66,26,3414,40,7.17,377.43,0,OP-002,5,3,Medium,245,120,Scheduled,4782.04,89,0,Unexpected downtime occurred
+MCH-004,12-01-2025,Morning,79,60,4905,37,3.65,465.17,24,OP-009,12,7,High,422,42,Scheduled,3372.11,99,0,Production quality is good
+MCH-003,22-10-2025,Night,58,32,2437,73,6.92,393,42,OP-028,12,9,High,221,7,Scheduled,390.76,100,0,Minor vibration noticed
+MCH-003,12-08-2025,Evening,82,37,4380,69,4.26,316.27,83,OP-038,3,6,Low,351,12,Recent,3322.08,70,0,Machine requires maintenance
+MCH-018,13-01-2025,Evening,74,56,3849,72,7.68,136.41,66,OP-003,7,2,Medium,954,84,Scheduled,4427.29,82,0,Efficient production process
+MCH-019,15-02-2025,Morning,63,32,3965,51,4.81,350.01,62,OP-020,6,1,Medium,998,110,Recent,2927.51,74,0,Unexpected downtime occurred
+MCH-019,04-06-2025,Evening,60,55,4906,49,4.42,330.52,50,OP-006,8,2,Medium,410,91,Overdue,1834.7,78,0,System running smoothly
+MCH-005,23-04-2025,Evening,84,50,2157,37,9.38,321.11,1,OP-039,13,1,Low,700,34,Scheduled,4122.46,88,0,Machine requires maintenance
+MCH-018,21-08-2025,Night,90,21,2742,58,2.88,270.4,81,OP-033,5,10,High,574,22,Scheduled,3934.31,79,0,Production quality is good
+MCH-010,17-01-2025,Evening,63,35,2306,69,1.64,287.9,63,OP-001,2,10,Low,669,45,Recent,2766.49,64,0,Unexpected downtime occurred
+MCH-006,26-12-2025,Morning,79,28,4849,55,6.05,200.5,73,OP-037,9,9,Medium,591,14,Recent,856.37,83,0,Unexpected downtime occurred
+MCH-001,11-08-2025,Night,90,28,1072,59,9.71,283.69,68,OP-006,14,10,Medium,674,1,Scheduled,1329.83,85,0,Quality issues observed
+MCH-005,20-12-2025,Night,53,57,1480,46,4.09,138.9,8,OP-045,11,12,Medium,446,60,Scheduled,3718.57,84,0,Excellent machine performance
+MCH-009,07-07-2025,Morning,53,30,4423,49,1.09,412.33,1,OP-034,8,8,High,919,114,Recent,4049.8,93,0,Machine requires maintenance
+MCH-012,10-12-2025,Night,77,73,1559,81,3.72,133.6,33,OP-047,6,7,High,586,75,Overdue,1468.4,86,0,Unexpected downtime occurred
+MCH-014,31-12-2025,Night,57,75,4397,84,5.31,88.23,59,OP-015,13,3,Medium,572,63,Overdue,1903.13,77,0,Operator performed well
+MCH-002,12-06-2025,Morning,51,41,1744,45,2.04,246.31,60,OP-045,10,8,Medium,481,120,Scheduled,480.4,79,0,Operator performed well
+MCH-017,22-11-2025,Night,90,52,2466,75,6.75,346.24,30,OP-026,7,2,Medium,379,51,Overdue,3595.96,79,0,Excellent machine performance
+MCH-014,15-03-2025,Morning,95,55,1099,72,9.98,246.97,9,OP-014,9,2,High,171,35,Recent,117.53,94,1,Unexpected downtime occurred
+MCH-013,21-08-2025,Morning,71,64,2082,36,4.79,174.54,75,OP-007,7,11,Low,620,66,Recent,328.05,69,0,System running smoothly
+MCH-009,12-08-2025,Evening,90,42,3555,45,3.87,301.18,35,OP-046,3,10,Medium,465,68,Recent,121.29,70,0,Excellent machine performance
+MCH-015,15-11-2025,Evening,65,64,3305,74,4.31,206.15,84,OP-031,6,3,High,193,66,Scheduled,3262.07,81,0,Excellent machine performance
+MCH-015,01-03-2025,Night,78,64,1412,88,1.59,469.79,48,OP-024,11,7,Medium,472,120,Recent,2145.2,79,0,Production quality is good
+MCH-011,01-12-2025,Night,98,53,4523,76,8.89,465.19,69,OP-031,13,1,High,438,46,Overdue,1557.98,90,1,Production quality is good
+MCH-016,10-08-2025,Morning,97,28,2088,85,4.44,276.07,48,OP-029,11,8,Low,536,82,Recent,4572.23,72,0,Tool wear increasing
+MCH-017,06-02-2025,Night,79,43,3642,77,4.18,197.55,2,OP-042,7,12,High,435,1,Recent,1044.73,100,0,Machine requires maintenance
+MCH-004,05-10-2025,Morning,61,27,2177,56,6.77,381.71,73,OP-032,2,7,Low,763,43,Overdue,2007.9,59,0,Minor vibration noticed
+MCH-001,15-07-2025,Morning,84,26,3008,82,4.7,66.52,4,OP-017,3,4,Medium,591,100,Recent,4707.53,70,0,Excellent machine performance
+MCH-008,18-12-2025,Night,60,55,3313,52,6.66,263.65,89,OP-014,4,5,Medium,967,63,Recent,2192.82,68,0,Production quality is good
+MCH-017,30-08-2025,Morning,95,37,1820,53,1.08,201.35,60,OP-040,10,10,High,139,117,Scheduled,2818,81,0,Efficient production process
+MCH-003,20-11-2025,Evening,99,22,4150,38,8.23,464.24,84,OP-036,6,1,Medium,458,80,Recent,493.65,57,1,Tool wear increasing
+MCH-020,07-08-2025,Night,70,47,4386,64,9.43,55.4,89,OP-048,1,4,Low,673,77,Recent,3971.82,69,1,Unexpected downtime occurred
+MCH-015,11-07-2025,Evening,70,25,1661,80,6.66,298.77,25,OP-024,9,1,Medium,353,27,Recent,2171.52,91,0,Machine requires maintenance
+MCH-015,17-01-2025,Night,54,63,3994,49,9.57,383.3,71,OP-045,5,1,Medium,680,90,Scheduled,4022.52,69,0,Unexpected downtime occurred
+MCH-014,12-01-2025,Morning,97,63,1559,66,1.94,268.26,4,OP-027,13,10,Medium,497,53,Overdue,1343.61,86,1,Tool wear increasing
+MCH-014,12-07-2025,Night,69,40,3964,71,5.04,88.43,14,OP-025,12,1,High,856,73,Overdue,2170.15,100,0,Quality issues observed
+MCH-002,22-01-2025,Evening,86,47,3938,46,6.22,487.61,15,OP-032,14,7,Medium,976,66,Recent,3954.09,97,0,Operator performed well
+MCH-013,30-04-2025,Morning,52,59,2271,76,6.03,283.1,0,OP-018,7,7,Medium,269,35,Recent,4872,88,0,Machine requires maintenance
+MCH-014,29-07-2025,Night,93,73,2813,60,4.31,326.38,15,OP-046,9,4,Low,789,101,Scheduled,392.17,67,0,Operator performed well
+MCH-019,02-11-2025,Night,82,73,3915,84,3.71,156.47,36,OP-018,9,12,Medium,800,119,Overdue,4081.04,76,0,Efficient production process
+MCH-007,27-09-2025,Night,58,20,1609,86,1.7,267.57,2,OP-037,1,2,Medium,610,62,Recent,1573.38,76,0,Unexpected downtime occurred
+MCH-003,11-07-2025,Evening,58,55,3461,37,4.22,243.12,51,OP-026,15,12,Medium,359,24,Recent,2798.64,91,0,Quality issues observed
+MCH-015,24-06-2025,Evening,53,40,1024,44,2.05,83.7,46,OP-009,1,3,Low,683,85,Scheduled,1521.45,67,0,Efficient production process
+MCH-014,12-10-2025,Night,84,79,3028,60,7.48,97.77,94,OP-035,3,8,Medium,558,47,Overdue,3105.88,66,1,Minor vibration noticed
+MCH-011,23-07-2025,Morning,66,62,1283,82,2.48,426.86,12,OP-008,6,8,High,628,38,Recent,1833.63,96,0,Unexpected downtime occurred
+MCH-015,13-06-2025,Morning,83,54,2472,59,1.06,157.92,79,OP-020,2,11,Medium,981,46,Recent,1734.71,67,0,Tool wear increasing
+MCH-013,08-09-2025,Evening,73,32,3928,75,5.75,137.73,54,OP-042,10,11,Medium,440,93,Recent,285.9,86,0,Quality issues observed
+MCH-018,15-08-2025,Morning,81,76,1300,49,6.15,277.21,20,OP-022,12,6,High,156,20,Recent,820.11,96,0,Machine requires maintenance
+MCH-006,07-01-2025,Evening,50,68,2091,89,8.78,395.94,65,OP-019,11,10,High,317,29,Scheduled,4593.68,81,0,Quality issues observed
+MCH-003,29-01-2025,Night,57,73,2030,68,5.98,77.88,53,OP-030,1,9,Medium,718,91,Scheduled,4991.56,67,0,Unexpected downtime occurred
+MCH-019,02-02-2025,Evening,94,73,1816,82,3.78,309.56,26,OP-028,1,11,Medium,915,30,Scheduled,3924.55,66,0,Production quality is good
+MCH-015,14-05-2025,Evening,72,29,4208,84,8.13,103.64,37,OP-035,13,12,High,784,120,Recent,1505.38,99,0,Efficient production process
+MCH-005,20-03-2025,Night,96,72,4235,41,5.63,66.41,89,OP-043,5,9,Low,830,115,Recent,2071.98,52,1,Quality issues observed
+MCH-010,27-02-2025,Morning,89,63,1082,78,1.25,73.73,57,OP-011,4,4,Medium,563,25,Recent,3723.57,73,0,Operator performed well
+MCH-007,26-01-2025,Evening,61,66,2920,46,5.88,425.37,61,OP-031,1,12,Medium,346,106,Recent,4845.72,67,0,Efficient production process
+MCH-017,14-08-2025,Evening,61,72,4721,71,9.13,103.09,45,OP-049,4,1,Medium,829,21,Scheduled,2331.81,67,0,Operator performed well
+MCH-007,12-10-2025,Night,95,29,4491,59,4.26,70.32,88,OP-048,3,1,Medium,472,20,Recent,4164.66,60,1,Quality issues observed
+MCH-012,04-01-2025,Morning,96,65,4144,58,3.32,247.05,10,OP-039,2,12,High,516,0,Recent,4877.84,82,0,Production quality is good
+MCH-017,09-04-2025,Evening,64,32,4308,48,1.86,429.8,71,OP-036,9,10,Low,130,36,Recent,4380.02,80,0,Efficient production process
+MCH-013,08-02-2025,Night,90,56,3093,75,1.94,168.08,7,OP-030,14,5,Medium,467,76,Scheduled,1213.03,93,0,Tool wear increasing
+MCH-020,28-09-2025,Evening,68,57,1617,40,4.61,239.77,96,OP-023,15,2,Medium,658,84,Scheduled,139.36,92,0,Efficient production process
+MCH-004,12-10-2025,Night,75,43,3975,63,6.16,67.97,70,OP-019,11,6,Medium,745,45,Overdue,2511.2,88,0,Machine requires maintenance
+MCH-010,06-06-2025,Morning,78,21,4871,79,1.27,252.09,63,OP-012,1,7,High,207,8,Recent,2703.67,79,0,Quality issues observed
+MCH-003,16-03-2025,Morning,71,41,3309,36,9.43,309.93,20,OP-015,7,1,Medium,683,16,Scheduled,1086.13,99,0,Minor vibration noticed
+MCH-009,15-10-2025,Morning,89,36,1175,73,7.67,306.91,71,OP-031,14,6,High,938,46,Recent,1494.9,91,0,Unexpected downtime occurred
+MCH-013,10-05-2025,Morning,70,55,2189,87,6.07,199.59,62,OP-043,13,8,Medium,517,84,Recent,3849.25,85,0,Excellent machine performance
+MCH-018,24-06-2025,Evening,100,33,3704,63,8.37,191.99,84,OP-037,4,12,Medium,719,94,Overdue,2404.7,63,1,System running smoothly
+MCH-015,25-03-2025,Evening,87,29,1841,88,1.26,97.98,63,OP-037,5,5,High,920,102,Recent,1655.04,82,0,Minor vibration noticed
+MCH-004,22-01-2025,Morning,69,54,1369,49,5.03,215.06,19,OP-015,10,12,Medium,497,58,Scheduled,3150.87,90,0,Operator performed well
+MCH-015,27-01-2025,Morning,78,44,2818,79,6.49,94.77,7,OP-029,5,7,Low,371,53,Recent,3298.52,83,0,Tool wear increasing
+MCH-002,14-07-2025,Morning,100,22,3101,67,8.37,394.97,57,OP-050,1,10,High,782,85,Scheduled,3870.04,67,1,Tool wear increasing
+MCH-015,03-12-2025,Evening,53,66,1689,53,7.94,484.82,45,OP-043,6,6,Medium,215,11,Scheduled,867.88,79,0,System running smoothly
+MCH-008,24-08-2025,Morning,56,57,4490,39,3.13,486.53,30,OP-026,13,4,High,940,63,Overdue,3733.43,98,0,Production quality is good
+MCH-008,02-04-2025,Morning,77,36,2779,61,9.44,439.28,92,OP-044,9,7,High,685,118,Overdue,3037.2,82,1,Machine requires maintenance
+MCH-017,21-01-2025,Morning,77,31,4578,81,1.68,320.36,8,OP-002,2,10,Medium,355,5,Scheduled,382.1,84,0,Unexpected downtime occurred
+MCH-012,30-10-2025,Night,53,73,2364,44,8.81,365.39,14,OP-020,7,9,Medium,180,52,Recent,3909.48,77,0,Minor vibration noticed
+MCH-019,23-12-2025,Morning,71,71,4198,66,9.72,178.34,93,OP-015,6,10,Medium,879,15,Scheduled,1977.09,75,1,Excellent machine performance
+MCH-010,25-03-2025,Night,61,43,2432,49,2.18,333.85,25,OP-004,5,10,Medium,227,89,Scheduled,1718.87,80,0,Efficient production process
+MCH-009,19-09-2025,Night,94,48,4995,32,7.36,255.04,9,OP-022,4,7,High,937,4,Recent,2295.57,88,0,System running smoothly
+MCH-005,27-05-2025,Morning,52,62,1366,66,0.88,266.91,28,OP-050,4,12,High,334,72,Scheduled,1796.26,81,0,Production quality is good
+MCH-006,14-09-2025,Night,71,44,4342,86,4.35,391,79,OP-038,6,5,Medium,652,45,Overdue,1757.6,84,0,Tool wear increasing
+MCH-020,27-02-2025,Morning,93,55,1643,69,5.4,176.86,35,OP-023,4,7,Low,280,103,Scheduled,4059.58,59,0,Excellent machine performance
+MCH-002,15-01-2025,Evening,51,77,4676,37,6.02,193.12,83,OP-026,5,3,Medium,256,13,Recent,710.08,65,0,Tool wear increasing
+MCH-013,11-06-2025,Evening,73,79,3426,69,9.39,466.09,36,OP-011,13,2,Medium,553,43,Overdue,4855.94,84,1,Quality issues observed
+MCH-006,12-06-2025,Evening,83,45,1072,73,6.89,75.3,85,OP-028,6,11,High,670,62,Recent,2819.17,83,0,System running smoothly
+MCH-005,16-11-2025,Evening,76,57,4994,85,5.07,268.54,70,OP-002,5,5,Low,956,105,Recent,996.33,64,0,Production quality is good
+MCH-001,08-10-2025,Night,90,20,4993,52,8.19,460.76,22,OP-008,7,4,High,860,93,Scheduled,742.96,84,0,Efficient production process
+MCH-006,07-10-2025,Morning,50,39,3962,69,9.53,324.66,40,OP-029,9,5,Medium,803,51,Recent,2998.4,82,0,Operator performed well
+MCH-006,12-01-2025,Morning,57,74,2271,40,0.71,295.88,92,OP-011,10,8,High,123,115,Scheduled,3201.7,79,0,Production quality is good
+MCH-016,01-10-2025,Morning,72,47,1859,75,9.83,162.38,79,OP-037,7,12,Medium,572,25,Recent,359.83,86,0,Unexpected downtime occurred
+MCH-004,28-09-2025,Evening,87,35,4856,37,1.32,204.47,27,OP-018,7,4,Medium,499,52,Recent,1290.71,76,0,Efficient production process
+MCH-011,27-07-2025,Evening,55,66,1042,58,8.24,433.42,47,OP-050,4,9,Medium,691,108,Recent,3997.76,66,0,Minor vibration noticed
+MCH-009,27-01-2025,Morning,71,36,3424,59,3.16,301.65,37,OP-014,1,7,High,233,28,Overdue,343.16,88,0,Production quality is good
+MCH-003,13-03-2025,Evening,74,59,2064,85,1.76,281.63,30,OP-010,14,10,Medium,520,18,Scheduled,4289.93,95,0,Efficient production process
+MCH-019,01-03-2025,Morning,67,47,3217,89,4.68,94.81,13,OP-035,8,12,Medium,312,46,Recent,3325,90,0,Minor vibration noticed
+MCH-008,25-05-2025,Morning,66,77,3259,39,6.62,57.21,96,OP-009,4,7,Medium,999,7,Recent,2228.67,74,0,Production quality is good
+MCH-005,03-04-2025,Morning,61,31,2516,68,4.12,483.66,72,OP-035,1,8,Low,581,22,Recent,1797.52,67,0,Excellent machine performance
+MCH-004,05-11-2025,Morning,55,46,4751,57,1.02,219.64,90,OP-011,5,12,Medium,447,116,Scheduled,194.32,64,0,Operator performed well
+MCH-006,08-01-2025,Morning,75,73,3086,78,6.19,321.45,87,OP-044,14,6,High,265,105,Recent,4143.55,87,0,Excellent machine performance
+MCH-002,20-03-2025,Morning,76,72,1368,65,9.07,85.87,76,OP-012,14,8,Low,447,34,Scheduled,799.34,75,0,Unexpected downtime occurred
